@@ -1,0 +1,211 @@
+Candidate ID,Role,Similarity Score,Matched Skills,AI Verdict,Label,Predicted Label
+1,Software Engineer,80.61,"python, pytorch, nlp, api, bert",High Match,1,1
+126,Software Engineer,80.38,"tensorflow, sbert, bert, nlp",High Match,1,1
+73,Software Engineer,79.94,"python, tensorflow, sbert, bert",High Match,1,1
+57,Software Engineer,79.63,"python, pytorch, nlp, tensorflow, sbert",High Match,1,1
+8,Software Engineer,79.06,"python, pytorch, tensorflow, api, bert",High Match,1,1
+117,Software Engineer,77.92,"sbert, api, bert, nlp",High Match,1,1
+115,Software Engineer,77.03,"sbert, tensorflow, api, bert",High Match,1,1
+144,Software Engineer,76.58,"python, nlp, tensorflow, api, sbert",High Match,1,1
+192,Backend Developer,76.35,"python, bert, nlp",Partial Match,1,1
+40,Software Engineer,76.14,"python, api, bert",Partial Match,1,1
+199,Data Scientist,75.93,"nlp, tensorflow, api, sbert, bert",High Match,1,1
+90,Software Engineer,75.57,"python, tensorflow, sbert, api",High Match,1,1
+111,Backend Developer,75.56,"python, pytorch, tensorflow, api, bert",High Match,1,1
+190,Backend Developer,75.48,"tensorflow, bert, nlp",Partial Match,1,1
+159,Backend Developer,75.47,"python, tensorflow, sbert, bert",High Match,1,1
+3,Software Engineer,75.45,"bert, nlp",Partial Match,1,1
+135,DevOps Engineer,75.21,"sbert, tensorflow, api, bert",High Match,0,1
+210,Data Scientist,74.6,"pytorch, nlp, tensorflow, api, sbert, bert",High Match,1,1
+188,Backend Developer,74.2,"python, pytorch, api, sbert, bert",High Match,1,1
+49,Data Scientist,74.16,"python, tensorflow, api, sbert, bert",High Match,1,1
+107,Backend Developer,73.83,"nlp, tensorflow, api, sbert, bert",High Match,1,1
+14,DevOps Engineer,73.55,"python, nlp, tensorflow, sbert, bert",High Match,0,1
+136,Data Scientist,73.45,"sbert, pytorch, tensorflow, bert",High Match,1,1
+179,Backend Developer,73.26,"python, pytorch, nlp, tensorflow, sbert",High Match,1,1
+56,Data Scientist,73.2,"python, pytorch, nlp, tensorflow, bert",High Match,1,1
+71,Backend Developer,73.07,"pytorch, tensorflow, api, bert",High Match,1,1
+55,Data Scientist,72.51,"python, nlp, tensorflow, api, bert",High Match,1,1
+95,Software Engineer,72.49,"bert, nlp",Partial Match,1,1
+183,Software Engineer,72.39,"sbert, pytorch, tensorflow, nlp",High Match,1,1
+29,Software Engineer,72.36,"python, tensorflow, api",Partial Match,1,1
+120,DevOps Engineer,72.32,"python, nlp, tensorflow, sbert, bert",High Match,0,1
+43,Backend Developer,72.25,"python, pytorch, tensorflow, sbert, bert",High Match,1,1
+139,Backend Developer,72.23,"python, pytorch, nlp, tensorflow, api, sbert",High Match,1,1
+6,Software Engineer,72.23,"sbert, api",Partial Match,1,1
+189,DevOps Engineer,72.22,"tensorflow, api, bert",Partial Match,0,1
+167,DevOps Engineer,71.77,"python, pytorch, tensorflow, sbert, bert",High Match,0,1
+24,DevOps Engineer,71.52,"pytorch, nlp, tensorflow, sbert, bert",High Match,0,1
+151,DevOps Engineer,71.02,"pytorch, nlp, tensorflow, sbert, bert",High Match,0,1
+132,Backend Developer,70.92,"python, pytorch, sbert, api",High Match,1,1
+169,DevOps Engineer,70.84,"python, pytorch, nlp, tensorflow, bert",High Match,0,1
+91,Backend Developer,70.8,"sbert, bert, nlp",Partial Match,1,1
+171,DevOps Engineer,70.65,"pytorch, nlp, tensorflow, api, bert",High Match,0,1
+27,Software Engineer,70.59,"python, pytorch, sbert, tensorflow",High Match,1,1
+154,DevOps Engineer,70.51,"python, pytorch, bert",Partial Match,0,1
+15,DevOps Engineer,70.49,"sbert, bert",Partial Match,0,1
+21,DevOps Engineer,70.22,"tensorflow, sbert, bert, nlp",High Match,0,1
+185,Backend Developer,70.14,"python, pytorch, tensorflow",Partial Match,1,1
+28,Data Scientist,69.73,"python, nlp, api, sbert, bert",High Match,1,1
+82,Software Engineer,69.6,"python, pytorch, sbert",Partial Match,1,1
+84,Data Scientist,69.49,"tensorflow, sbert, bert, nlp",High Match,1,1
+102,Backend Developer,69.46,"python, pytorch, nlp, sbert, bert",High Match,1,1
+69,DevOps Engineer,69.03,"python, api, bert",Partial Match,0,1
+59,Data Scientist,68.9,"python, pytorch, api, sbert, bert",High Match,1,1
+33,Software Engineer,68.8,tensorflow,Partial Match,1,1
+104,Backend Developer,68.79,"sbert, pytorch, api",Partial Match,1,1
+119,DevOps Engineer,68.77,"python, api, bert, nlp",High Match,0,1
+25,DevOps Engineer,68.43,"pytorch, sbert, bert, nlp",High Match,0,1
+41,Backend Developer,68.38,"pytorch, nlp, tensorflow, api, sbert",High Match,1,1
+17,Software Engineer,68.04,"python, tensorflow, sbert, api",High Match,1,1
+37,DevOps Engineer,68.04,"sbert, pytorch, tensorflow",Partial Match,0,1
+193,Data Scientist,67.73,"pytorch, nlp, api, sbert, bert",High Match,1,1
+146,Software Engineer,67.25,"python, tensorflow, api",Partial Match,1,1
+5,Software Engineer,67.14,"python, tensorflow, sbert",Partial Match,1,1
+75,DevOps Engineer,67.09,"python, pytorch, nlp, tensorflow, sbert, bert",High Match,0,1
+44,Data Scientist,66.95,"python, pytorch, api, nlp",High Match,1,1
+123,Data Scientist,66.36,"sbert, api, bert, nlp",High Match,1,1
+181,Data Scientist,66.28,"pytorch, nlp, tensorflow, api, bert",High Match,1,1
+194,DevOps Engineer,65.18,"python, pytorch, sbert, api",High Match,0,1
+172,Backend Developer,65.15,"tensorflow, api, nlp",Partial Match,1,1
+67,DevOps Engineer,65.08,"python, pytorch, nlp, tensorflow, bert",High Match,0,1
+174,Frontend Developer,64.59,"api, bert",Partial Match,0,1
+2,DevOps Engineer,64.51,"python, sbert, api, nlp",High Match,0,1
+89,Data Scientist,64.33,"sbert, pytorch, tensorflow, api",High Match,1,1
+45,DevOps Engineer,64.12,"pytorch, api, nlp",Partial Match,0,1
+200,Backend Developer,63.4,"python, sbert, api, nlp",High Match,1,1
+186,Data Scientist,63.29,"python, sbert, bert",Partial Match,1,1
+152,Frontend Developer,62.97,bert,Partial Match,0,1
+47,Data Scientist,62.97,"python, sbert, api",Partial Match,1,1
+209,Data Scientist,62.16,"tensorflow, sbert, nlp",Partial Match,1,1
+145,Backend Developer,61.46,"python, pytorch, api",Partial Match,1,1
+101,Frontend Developer,61.04,bert,Partial Match,0,1
+92,Frontend Developer,60.54,bert,Partial Match,0,1
+153,Project Manager,60.06,"sbert, bert",Partial Match,0,1
+50,Data Scientist,60.05,"python, sbert",Partial Match,1,1
+63,Data Scientist,59.9,"python, sbert, nlp",Partial Match,1,0
+182,DevOps Engineer,59.89,"python, nlp",Partial Match,0,0
+178,Backend Developer,59.72,sbert,Partial Match,1,0
+78,Frontend Developer,59.46,python,Partial Match,0,0
+66,Product Designer,59.28,tensorflow,Partial Match,0,0
+207,Frontend Developer,58.76,python,Partial Match,0,0
+86,Project Manager,58.31,tensorflow,Partial Match,0,0
+196,Product Designer,58.1,tensorflow,Partial Match,0,0
+96,Product Designer,57.8,tensorflow,Partial Match,0,0
+150,Frontend Developer,57.79,python,Partial Match,0,0
+129,Project Manager,57.21,"pytorch, bert",Partial Match,0,0
+127,Backend Developer,57.04,"python, api",Partial Match,1,0
+98,Frontend Developer,56.95,pytorch,Partial Match,0,0
+197,Product Designer,56.92,tensorflow,Partial Match,0,0
+106,Backend Developer,56.86,api,Partial Match,1,0
+19,HR Specialist,56.67,python,Partial Match,0,0
+165,Product Designer,55.47,"pytorch, api",Partial Match,0,0
+46,Project Manager,55.19,"python, nlp",Partial Match,0,0
+175,Frontend Developer,55.18,,Low Match,0,0
+20,Project Manager,54.9,tensorflow,Partial Match,0,0
+157,Product Designer,54.6,python,Partial Match,0,0
+32,Frontend Developer,54.53,pytorch,Partial Match,0,0
+124,HR Specialist,54.06,"tensorflow, sbert",Partial Match,0,0
+158,Frontend Developer,53.99,pytorch,Partial Match,0,0
+11,Frontend Developer,52.66,api,Partial Match,0,0
+22,Frontend Developer,52.18,,Low Match,0,0
+52,HR Specialist,52.17,tensorflow,Partial Match,0,0
+26,HR Specialist,51.97,api,Partial Match,0,0
+79,Product Designer,51.86,,Low Match,0,0
+170,Product Designer,51.79,sbert,Partial Match,0,0
+113,HR Specialist,51.61,bert,Partial Match,0,0
+133,Project Manager,51.55,python,Partial Match,0,0
+180,Frontend Developer,51.54,,Low Match,0,0
+128,Frontend Developer,51.04,,Low Match,0,0
+53,HR Specialist,50.96,"sbert, nlp",Partial Match,0,0
+34,Frontend Developer,50.86,,Low Match,0,0
+177,HR Specialist,50.55,"api, nlp",Partial Match,0,0
+93,Product Designer,50.53,,Low Match,0,0
+195,Marketing Manager,50.43,"python, bert",Partial Match,0,0
+30,Frontend Developer,50.4,,Low Match,0,0
+168,Frontend Developer,50.32,,Low Match,0,0
+10,HR Specialist,50.2,,Low Match,0,0
+164,HR Specialist,49.99,api,Partial Match,0,0
+202,Sales Executive,49.93,tensorflow,Partial Match,0,0
+204,HR Specialist,49.72,nlp,Partial Match,0,0
+16,Product Designer,49.61,,Low Match,0,0
+7,Project Manager,49.52,"api, nlp",Partial Match,0,0
+121,Product Designer,49.16,,Low Match,0,0
+122,Product Designer,49.03,,Low Match,0,0
+155,Frontend Developer,48.92,,Low Match,0,0
+160,HR Specialist,48.65,nlp,Partial Match,0,0
+51,HR Specialist,48.5,bert,Partial Match,0,0
+173,HR Specialist,48.46,pytorch,Partial Match,0,0
+42,HR Specialist,48.14,,Low Match,0,0
+140,Marketing Manager,48.11,bert,Partial Match,0,0
+60,Product Designer,48.09,,Low Match,0,0
+85,Project Manager,48.05,pytorch,Partial Match,0,0
+187,Product Designer,47.98,,Low Match,0,0
+206,Product Designer,47.97,,Low Match,0,0
+118,Product Designer,47.83,,Low Match,0,0
+205,HR Specialist,47.82,nlp,Partial Match,0,0
+138,Product Designer,47.73,,Low Match,0,0
+184,Sales Executive,47.71,bert,Partial Match,0,0
+72,Product Designer,47.58,,Low Match,0,0
+87,Product Designer,47.37,,Low Match,0,0
+198,Product Designer,46.96,,Low Match,0,0
+105,Project Manager,46.66,pytorch,Partial Match,0,0
+61,Sales Executive,46.41,api,Partial Match,0,0
+137,Sales Executive,46.0,pytorch,Partial Match,0,0
+70,Product Designer,45.98,,Low Match,0,0
+81,Project Manager,45.75,pytorch,Partial Match,0,0
+103,HR Specialist,45.72,,Low Match,0,0
+166,HR Specialist,45.56,nlp,Partial Match,0,0
+147,HR Specialist,44.91,,Low Match,0,0
+203,Project Manager,44.89,sbert,Partial Match,0,0
+142,HR Specialist,44.77,api,Partial Match,0,0
+125,HR Specialist,44.62,api,Partial Match,0,0
+9,HR Specialist,43.81,,Low Match,0,0
+130,Sales Executive,43.64,nlp,Partial Match,0,0
+35,HR Specialist,43.61,,Low Match,0,0
+64,Sales Executive,43.35,python,Partial Match,0,0
+74,HR Specialist,42.98,,Low Match,0,0
+112,Sales Executive,42.85,,Low Match,0,0
+116,Sales Executive,42.75,nlp,Partial Match,0,0
+163,HR Specialist,42.71,,Low Match,0,0
+23,Sales Executive,42.66,sbert,Partial Match,0,0
+13,Sales Executive,42.55,api,Partial Match,0,0
+99,HR Specialist,42.52,,Low Match,0,0
+80,Project Manager,42.13,,Low Match,0,0
+149,HR Specialist,42.12,,Low Match,0,0
+162,HR Specialist,41.81,,Low Match,0,0
+156,Project Manager,41.64,,Low Match,0,0
+141,Project Manager,41.06,,Low Match,0,0
+68,Project Manager,40.98,,Low Match,0,0
+88,Project Manager,40.94,,Low Match,0,0
+110,Project Manager,40.89,,Low Match,0,0
+58,HR Specialist,40.85,,Low Match,0,0
+77,Marketing Manager,40.4,pytorch,Partial Match,0,0
+12,Marketing Manager,39.97,python,Partial Match,0,0
+109,Project Manager,39.69,,Low Match,0,0
+48,Project Manager,39.65,,Low Match,0,0
+97,Sales Executive,39.06,,Low Match,0,0
+83,Sales Executive,38.93,,Low Match,0,0
+38,Sales Executive,38.82,,Low Match,0,0
+18,Marketing Manager,38.82,pytorch,Partial Match,0,0
+108,Project Manager,38.78,,Low Match,0,0
+54,Marketing Manager,38.49,sbert,Partial Match,0,0
+134,Sales Executive,37.78,,Low Match,0,0
+143,Marketing Manager,37.17,sbert,Partial Match,0,0
+161,Sales Executive,36.56,nlp,Partial Match,0,0
+39,Sales Executive,36.22,,Low Match,0,0
+31,Sales Executive,35.88,,Low Match,0,0
+100,Marketing Manager,35.68,,Low Match,0,0
+94,Marketing Manager,34.66,,Low Match,0,0
+65,Marketing Manager,34.32,,Low Match,0,0
+176,Marketing Manager,34.09,,Low Match,0,0
+76,Marketing Manager,33.88,,Low Match,0,0
+191,Marketing Manager,33.87,,Low Match,0,0
+114,Marketing Manager,33.81,,Low Match,0,0
+62,Marketing Manager,33.75,,Low Match,0,0
+36,Marketing Manager,33.57,,Low Match,0,0
+4,Marketing Manager,33.46,,Low Match,0,0
+201,Marketing Manager,32.96,,Low Match,0,0
+208,Marketing Manager,32.88,,Low Match,0,0
+131,Sales Executive,32.65,,Low Match,0,0
+148,Marketing Manager,29.99,,Low Match,0,0

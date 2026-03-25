@@ -1,0 +1,3534 @@
+[
+    {
+        "id": 1,
+        "name": "Candidate 1",
+        "role": "Software Engineer",
+        "experience_years": 1,
+        "skills": [
+            "NLP",
+            "Python",
+            "BERT",
+            "PyTorch",
+            "Machine Learning",
+            "API",
+            "Docker",
+            "SQL",
+            "Leadership"
+        ],
+        "summary": "A dedicated Software Engineer with 14 years of experience. Proficient in NLP, Python, BERT.",
+        "label": 1
+    },
+    {
+        "id": 2,
+        "name": "Candidate 2",
+        "role": "DevOps Engineer",
+        "experience_years": 2,
+        "skills": [
+            "Kubernetes",
+            "NLP",
+            "SBERT",
+            "API",
+            "Python",
+            "Agile"
+        ],
+        "summary": "A dedicated DevOps Engineer with 13 years of experience. Proficient in Kubernetes, NLP, SBERT.",
+        "label": 0
+    },
+    {
+        "id": 3,
+        "name": "Candidate 3",
+        "role": "Software Engineer",
+        "experience_years": 11,
+        "skills": [
+            "Docker",
+            "BERT",
+            "Machine Learning",
+            "NLP",
+            "Leadership",
+            "Agile",
+            "Teamwork"
+        ],
+        "summary": "A dedicated Software Engineer with 5 years of experience. Proficient in Docker, BERT, Machine Learning.",
+        "label": 1
+    },
+    {
+        "id": 4,
+        "name": "Candidate 4",
+        "role": "Marketing Manager",
+        "experience_years": 11,
+        "skills": [
+            "Leadership",
+            "Agile",
+            "Scrum",
+            "Communication"
+        ],
+        "summary": "A dedicated Marketing Manager with 13 years of experience. Proficient in Leadership, Agile, Scrum.",
+        "label": 0
+    },
+    {
+        "id": 5,
+        "name": "Candidate 5",
+        "role": "Software Engineer",
+        "experience_years": 13,
+        "skills": [
+            "Kubernetes",
+            "Docker",
+            "TensorFlow",
+            "SQL",
+            "SBERT",
+            "Python",
+            "Agile",
+            "Communication",
+            "Scrum"
+        ],
+        "summary": "A dedicated Software Engineer with 11 years of experience. Proficient in Kubernetes, Docker, TensorFlow.",
+        "label": 1
+    },
+    {
+        "id": 6,
+        "name": "Candidate 6",
+        "role": "Software Engineer",
+        "experience_years": 6,
+        "skills": [
+            "API",
+            "Machine Learning",
+            "SQL",
+            "SBERT",
+            "Docker",
+            "Agile",
+            "Communication",
+            "Leadership"
+        ],
+        "summary": "A dedicated Software Engineer with 5 years of experience. Proficient in API, Machine Learning, SQL.",
+        "label": 1
+    },
+    {
+        "id": 7,
+        "name": "Candidate 7",
+        "role": "Project Manager",
+        "experience_years": 5,
+        "skills": [
+            "Agile",
+            "Communication",
+            "Teamwork",
+            "Leadership",
+            "Scrum",
+            "NLP",
+            "API"
+        ],
+        "summary": "A dedicated Project Manager with 4 years of experience. Proficient in Agile, Communication, Teamwork.",
+        "label": 0
+    },
+    {
+        "id": 8,
+        "name": "Candidate 8",
+        "role": "Software Engineer",
+        "experience_years": 3,
+        "skills": [
+            "BERT",
+            "Python",
+            "TensorFlow",
+            "PyTorch",
+            "Kubernetes",
+            "API",
+            "Docker",
+            "Agile",
+            "Management",
+            "Scrum"
+        ],
+        "summary": "A dedicated Software Engineer with 15 years of experience. Proficient in BERT, Python, TensorFlow.",
+        "label": 1
+    },
+    {
+        "id": 9,
+        "name": "Candidate 9",
+        "role": "HR Specialist",
+        "experience_years": 6,
+        "skills": [
+            "Scrum",
+            "Agile",
+            "Teamwork",
+            "Management",
+            "Leadership",
+            "Machine Learning",
+            "Docker"
+        ],
+        "summary": "A dedicated HR Specialist with 2 years of experience. Proficient in Scrum, Agile, Teamwork.",
+        "label": 0
+    },
+    {
+        "id": 10,
+        "name": "Candidate 10",
+        "role": "HR Specialist",
+        "experience_years": 5,
+        "skills": [
+            "Management",
+            "Agile",
+            "Communication",
+            "Scrum",
+            "Kubernetes",
+            "Machine Learning"
+        ],
+        "summary": "A dedicated HR Specialist with 3 years of experience. Proficient in Management, Agile, Communication.",
+        "label": 0
+    },
+    {
+        "id": 11,
+        "name": "Candidate 11",
+        "role": "Frontend Developer",
+        "experience_years": 4,
+        "skills": [
+            "Scrum",
+            "Management",
+            "Leadership",
+            "Agile",
+            "Communication",
+            "API",
+            "Kubernetes"
+        ],
+        "summary": "A dedicated Frontend Developer with 8 years of experience. Proficient in Scrum, Management, Leadership.",
+        "label": 0
+    },
+    {
+        "id": 12,
+        "name": "Candidate 12",
+        "role": "Marketing Manager",
+        "experience_years": 5,
+        "skills": [
+            "Management",
+            "Scrum",
+            "Teamwork",
+            "Agile",
+            "Communication",
+            "Leadership",
+            "Docker",
+            "Python"
+        ],
+        "summary": "A dedicated Marketing Manager with 3 years of experience. Proficient in Management, Scrum, Teamwork.",
+        "label": 0
+    },
+    {
+        "id": 13,
+        "name": "Candidate 13",
+        "role": "Sales Executive",
+        "experience_years": 13,
+        "skills": [
+            "Communication",
+            "Agile",
+            "Management",
+            "Scrum",
+            "Teamwork",
+            "Leadership",
+            "Docker",
+            "API"
+        ],
+        "summary": "A dedicated Sales Executive with 8 years of experience. Proficient in Communication, Agile, Management.",
+        "label": 0
+    },
+    {
+        "id": 14,
+        "name": "Candidate 14",
+        "role": "DevOps Engineer",
+        "experience_years": 7,
+        "skills": [
+            "TensorFlow",
+            "BERT",
+            "Docker",
+            "NLP",
+            "SBERT",
+            "Python",
+            "SQL",
+            "Machine Learning",
+            "Leadership",
+            "Management"
+        ],
+        "summary": "A dedicated DevOps Engineer with 12 years of experience. Proficient in TensorFlow, BERT, Docker.",
+        "label": 0
+    },
+    {
+        "id": 15,
+        "name": "Candidate 15",
+        "role": "DevOps Engineer",
+        "experience_years": 8,
+        "skills": [
+            "BERT",
+            "SBERT",
+            "Machine Learning",
+            "SQL",
+            "Teamwork",
+            "Agile"
+        ],
+        "summary": "A dedicated DevOps Engineer with 11 years of experience. Proficient in BERT, SBERT, Machine Learning.",
+        "label": 0
+    },
+    {
+        "id": 16,
+        "name": "Candidate 16",
+        "role": "Product Designer",
+        "experience_years": 5,
+        "skills": [
+            "Communication",
+            "Management",
+            "Teamwork",
+            "Agile",
+            "Scrum",
+            "Docker"
+        ],
+        "summary": "A dedicated Product Designer with 11 years of experience. Proficient in Communication, Management, Teamwork.",
+        "label": 0
+    },
+    {
+        "id": 17,
+        "name": "Candidate 17",
+        "role": "Software Engineer",
+        "experience_years": 10,
+        "skills": [
+            "Kubernetes",
+            "TensorFlow",
+            "Docker",
+            "SBERT",
+            "API",
+            "Python",
+            "SQL",
+            "Communication",
+            "Leadership",
+            "Scrum"
+        ],
+        "summary": "A dedicated Software Engineer with 13 years of experience. Proficient in Kubernetes, TensorFlow, Docker.",
+        "label": 1
+    },
+    {
+        "id": 18,
+        "name": "Candidate 18",
+        "role": "Marketing Manager",
+        "experience_years": 10,
+        "skills": [
+            "Leadership",
+            "Management",
+            "Agile",
+            "Teamwork",
+            "Communication",
+            "Scrum",
+            "PyTorch"
+        ],
+        "summary": "A dedicated Marketing Manager with 12 years of experience. Proficient in Leadership, Management, Agile.",
+        "label": 0
+    },
+    {
+        "id": 19,
+        "name": "Candidate 19",
+        "role": "HR Specialist",
+        "experience_years": 15,
+        "skills": [
+            "Management",
+            "Leadership",
+            "Agile",
+            "Teamwork",
+            "Python",
+            "Machine Learning"
+        ],
+        "summary": "A dedicated HR Specialist with 8 years of experience. Proficient in Management, Leadership, Agile.",
+        "label": 0
+    },
+    {
+        "id": 20,
+        "name": "Candidate 20",
+        "role": "Project Manager",
+        "experience_years": 9,
+        "skills": [
+            "Scrum",
+            "Communication",
+            "Teamwork",
+            "Agile",
+            "Leadership",
+            "Management",
+            "Machine Learning",
+            "TensorFlow"
+        ],
+        "summary": "A dedicated Project Manager with 11 years of experience. Proficient in Scrum, Communication, Teamwork.",
+        "label": 0
+    },
+    {
+        "id": 21,
+        "name": "Candidate 21",
+        "role": "DevOps Engineer",
+        "experience_years": 3,
+        "skills": [
+            "SBERT",
+            "Kubernetes",
+            "NLP",
+            "TensorFlow",
+            "BERT",
+            "Machine Learning",
+            "Teamwork"
+        ],
+        "summary": "A dedicated DevOps Engineer with 5 years of experience. Proficient in SBERT, Kubernetes, NLP.",
+        "label": 0
+    },
+    {
+        "id": 22,
+        "name": "Candidate 22",
+        "role": "Frontend Developer",
+        "experience_years": 5,
+        "skills": [
+            "Management",
+            "Communication",
+            "Leadership",
+            "Teamwork"
+        ],
+        "summary": "A dedicated Frontend Developer with 7 years of experience. Proficient in Management, Communication, Leadership.",
+        "label": 0
+    },
+    {
+        "id": 23,
+        "name": "Candidate 23",
+        "role": "Sales Executive",
+        "experience_years": 9,
+        "skills": [
+            "Communication",
+            "Scrum",
+            "Leadership",
+            "Agile",
+            "SBERT"
+        ],
+        "summary": "A dedicated Sales Executive with 4 years of experience. Proficient in Communication, Scrum, Leadership.",
+        "label": 0
+    },
+    {
+        "id": 24,
+        "name": "Candidate 24",
+        "role": "DevOps Engineer",
+        "experience_years": 4,
+        "skills": [
+            "TensorFlow",
+            "PyTorch",
+            "BERT",
+            "Machine Learning",
+            "Docker",
+            "SBERT",
+            "NLP",
+            "Communication",
+            "Teamwork",
+            "Leadership"
+        ],
+        "summary": "A dedicated DevOps Engineer with 1 years of experience. Proficient in TensorFlow, PyTorch, BERT.",
+        "label": 0
+    },
+    {
+        "id": 25,
+        "name": "Candidate 25",
+        "role": "DevOps Engineer",
+        "experience_years": 5,
+        "skills": [
+            "BERT",
+            "NLP",
+            "SBERT",
+            "PyTorch",
+            "Docker",
+            "Agile",
+            "Scrum",
+            "Leadership"
+        ],
+        "summary": "A dedicated DevOps Engineer with 13 years of experience. Proficient in BERT, NLP, SBERT.",
+        "label": 0
+    },
+    {
+        "id": 26,
+        "name": "Candidate 26",
+        "role": "HR Specialist",
+        "experience_years": 9,
+        "skills": [
+            "Leadership",
+            "Management",
+            "Agile",
+            "Communication",
+            "Scrum",
+            "API",
+            "Machine Learning"
+        ],
+        "summary": "A dedicated HR Specialist with 12 years of experience. Proficient in Leadership, Management, Agile.",
+        "label": 0
+    },
+    {
+        "id": 27,
+        "name": "Candidate 27",
+        "role": "Software Engineer",
+        "experience_years": 13,
+        "skills": [
+            "TensorFlow",
+            "SBERT",
+            "PyTorch",
+            "Python",
+            "Communication"
+        ],
+        "summary": "A dedicated Software Engineer with 10 years of experience. Proficient in TensorFlow, SBERT, PyTorch.",
+        "label": 1
+    },
+    {
+        "id": 28,
+        "name": "Candidate 28",
+        "role": "Data Scientist",
+        "experience_years": 12,
+        "skills": [
+            "NLP",
+            "SBERT",
+            "API",
+            "BERT",
+            "SQL",
+            "Docker",
+            "Python",
+            "Scrum",
+            "Agile",
+            "Communication"
+        ],
+        "summary": "A dedicated Data Scientist with 1 years of experience. Proficient in NLP, SBERT, API.",
+        "label": 1
+    },
+    {
+        "id": 29,
+        "name": "Candidate 29",
+        "role": "Software Engineer",
+        "experience_years": 15,
+        "skills": [
+            "Machine Learning",
+            "API",
+            "TensorFlow",
+            "Python",
+            "Docker",
+            "Kubernetes",
+            "Leadership",
+            "Scrum"
+        ],
+        "summary": "A dedicated Software Engineer with 10 years of experience. Proficient in Machine Learning, API, TensorFlow.",
+        "label": 1
+    },
+    {
+        "id": 30,
+        "name": "Candidate 30",
+        "role": "Frontend Developer",
+        "experience_years": 13,
+        "skills": [
+            "Leadership",
+            "Communication",
+            "Agile",
+            "Teamwork",
+            "Scrum",
+            "Management"
+        ],
+        "summary": "A dedicated Frontend Developer with 12 years of experience. Proficient in Leadership, Communication, Agile.",
+        "label": 0
+    },
+    {
+        "id": 31,
+        "name": "Candidate 31",
+        "role": "Sales Executive",
+        "experience_years": 13,
+        "skills": [
+            "Communication",
+            "Scrum",
+            "Leadership",
+            "Management"
+        ],
+        "summary": "A dedicated Sales Executive with 10 years of experience. Proficient in Communication, Scrum, Leadership.",
+        "label": 0
+    },
+    {
+        "id": 32,
+        "name": "Candidate 32",
+        "role": "Frontend Developer",
+        "experience_years": 9,
+        "skills": [
+            "Scrum",
+            "Management",
+            "Leadership",
+            "Communication",
+            "PyTorch"
+        ],
+        "summary": "A dedicated Frontend Developer with 11 years of experience. Proficient in Scrum, Management, Leadership.",
+        "label": 0
+    },
+    {
+        "id": 33,
+        "name": "Candidate 33",
+        "role": "Software Engineer",
+        "experience_years": 1,
+        "skills": [
+            "SQL",
+            "Machine Learning",
+            "Docker",
+            "TensorFlow",
+            "Communication",
+            "Management",
+            "Agile"
+        ],
+        "summary": "A dedicated Software Engineer with 14 years of experience. Proficient in SQL, Machine Learning, Docker.",
+        "label": 1
+    },
+    {
+        "id": 34,
+        "name": "Candidate 34",
+        "role": "Frontend Developer",
+        "experience_years": 9,
+        "skills": [
+            "Leadership",
+            "Scrum",
+            "Management",
+            "Teamwork",
+            "Communication",
+            "Agile"
+        ],
+        "summary": "A dedicated Frontend Developer with 6 years of experience. Proficient in Leadership, Scrum, Management.",
+        "label": 0
+    },
+    {
+        "id": 35,
+        "name": "Candidate 35",
+        "role": "HR Specialist",
+        "experience_years": 6,
+        "skills": [
+            "Communication",
+            "Leadership",
+            "Scrum",
+            "Management",
+            "Agile",
+            "Teamwork",
+            "Kubernetes"
+        ],
+        "summary": "A dedicated HR Specialist with 12 years of experience. Proficient in Communication, Leadership, Scrum.",
+        "label": 0
+    },
+    {
+        "id": 36,
+        "name": "Candidate 36",
+        "role": "Marketing Manager",
+        "experience_years": 4,
+        "skills": [
+            "Leadership",
+            "Agile",
+            "Management",
+            "Scrum"
+        ],
+        "summary": "A dedicated Marketing Manager with 4 years of experience. Proficient in Leadership, Agile, Management.",
+        "label": 0
+    },
+    {
+        "id": 37,
+        "name": "Candidate 37",
+        "role": "DevOps Engineer",
+        "experience_years": 1,
+        "skills": [
+            "TensorFlow",
+            "PyTorch",
+            "SBERT",
+            "Kubernetes",
+            "SQL",
+            "Agile"
+        ],
+        "summary": "A dedicated DevOps Engineer with 11 years of experience. Proficient in TensorFlow, PyTorch, SBERT.",
+        "label": 0
+    },
+    {
+        "id": 38,
+        "name": "Candidate 38",
+        "role": "Sales Executive",
+        "experience_years": 2,
+        "skills": [
+            "Agile",
+            "Scrum",
+            "Leadership",
+            "Communication",
+            "Management",
+            "Teamwork"
+        ],
+        "summary": "A dedicated Sales Executive with 2 years of experience. Proficient in Agile, Scrum, Leadership.",
+        "label": 0
+    },
+    {
+        "id": 39,
+        "name": "Candidate 39",
+        "role": "Sales Executive",
+        "experience_years": 14,
+        "skills": [
+            "Scrum",
+            "Leadership",
+            "Communication",
+            "Management"
+        ],
+        "summary": "A dedicated Sales Executive with 10 years of experience. Proficient in Scrum, Leadership, Communication.",
+        "label": 0
+    },
+    {
+        "id": 40,
+        "name": "Candidate 40",
+        "role": "Software Engineer",
+        "experience_years": 9,
+        "skills": [
+            "BERT",
+            "Machine Learning",
+            "Docker",
+            "Python",
+            "API",
+            "Kubernetes",
+            "Teamwork"
+        ],
+        "summary": "A dedicated Software Engineer with 5 years of experience. Proficient in BERT, Machine Learning, Docker.",
+        "label": 1
+    },
+    {
+        "id": 41,
+        "name": "Candidate 41",
+        "role": "Backend Developer",
+        "experience_years": 10,
+        "skills": [
+            "Kubernetes",
+            "Machine Learning",
+            "NLP",
+            "TensorFlow",
+            "SBERT",
+            "PyTorch",
+            "API",
+            "Leadership",
+            "Scrum"
+        ],
+        "summary": "A dedicated Backend Developer with 11 years of experience. Proficient in Kubernetes, Machine Learning, NLP.",
+        "label": 1
+    },
+    {
+        "id": 42,
+        "name": "Candidate 42",
+        "role": "HR Specialist",
+        "experience_years": 15,
+        "skills": [
+            "Teamwork",
+            "Agile",
+            "Leadership",
+            "Scrum",
+            "Communication",
+            "Machine Learning"
+        ],
+        "summary": "A dedicated HR Specialist with 12 years of experience. Proficient in Teamwork, Agile, Leadership.",
+        "label": 0
+    },
+    {
+        "id": 43,
+        "name": "Candidate 43",
+        "role": "Backend Developer",
+        "experience_years": 11,
+        "skills": [
+            "PyTorch",
+            "Kubernetes",
+            "Python",
+            "Machine Learning",
+            "TensorFlow",
+            "BERT",
+            "SQL",
+            "SBERT",
+            "Teamwork",
+            "Management",
+            "Scrum"
+        ],
+        "summary": "A dedicated Backend Developer with 5 years of experience. Proficient in PyTorch, Kubernetes, Python.",
+        "label": 1
+    },
+    {
+        "id": 44,
+        "name": "Candidate 44",
+        "role": "Data Scientist",
+        "experience_years": 1,
+        "skills": [
+            "Python",
+            "NLP",
+            "Machine Learning",
+            "PyTorch",
+            "API",
+            "Kubernetes",
+            "Agile",
+            "Leadership",
+            "Management"
+        ],
+        "summary": "A dedicated Data Scientist with 4 years of experience. Proficient in Python, NLP, Machine Learning.",
+        "label": 1
+    },
+    {
+        "id": 45,
+        "name": "Candidate 45",
+        "role": "DevOps Engineer",
+        "experience_years": 2,
+        "skills": [
+            "API",
+            "Machine Learning",
+            "Docker",
+            "PyTorch",
+            "NLP",
+            "SQL",
+            "Teamwork",
+            "Agile"
+        ],
+        "summary": "A dedicated DevOps Engineer with 6 years of experience. Proficient in API, Machine Learning, Docker.",
+        "label": 0
+    },
+    {
+        "id": 46,
+        "name": "Candidate 46",
+        "role": "Project Manager",
+        "experience_years": 3,
+        "skills": [
+            "Agile",
+            "Management",
+            "Communication",
+            "Scrum",
+            "Leadership",
+            "NLP",
+            "Python"
+        ],
+        "summary": "A dedicated Project Manager with 10 years of experience. Proficient in Agile, Management, Communication.",
+        "label": 0
+    },
+    {
+        "id": 47,
+        "name": "Candidate 47",
+        "role": "Data Scientist",
+        "experience_years": 7,
+        "skills": [
+            "API",
+            "Docker",
+            "SBERT",
+            "Machine Learning",
+            "Kubernetes",
+            "Python",
+            "SQL",
+            "Agile"
+        ],
+        "summary": "A dedicated Data Scientist with 13 years of experience. Proficient in API, Docker, SBERT.",
+        "label": 1
+    },
+    {
+        "id": 48,
+        "name": "Candidate 48",
+        "role": "Project Manager",
+        "experience_years": 11,
+        "skills": [
+            "Scrum",
+            "Teamwork",
+            "Management",
+            "Leadership",
+            "Agile",
+            "Communication"
+        ],
+        "summary": "A dedicated Project Manager with 13 years of experience. Proficient in Scrum, Teamwork, Management.",
+        "label": 0
+    },
+    {
+        "id": 49,
+        "name": "Candidate 49",
+        "role": "Data Scientist",
+        "experience_years": 2,
+        "skills": [
+            "BERT",
+            "SQL",
+            "API",
+            "Machine Learning",
+            "SBERT",
+            "Docker",
+            "TensorFlow",
+            "Python",
+            "Scrum"
+        ],
+        "summary": "A dedicated Data Scientist with 4 years of experience. Proficient in BERT, SQL, API.",
+        "label": 1
+    },
+    {
+        "id": 50,
+        "name": "Candidate 50",
+        "role": "Data Scientist",
+        "experience_years": 6,
+        "skills": [
+            "Python",
+            "Machine Learning",
+            "SBERT",
+            "Kubernetes",
+            "Management",
+            "Leadership",
+            "Communication"
+        ],
+        "summary": "A dedicated Data Scientist with 9 years of experience. Proficient in Python, Machine Learning, SBERT.",
+        "label": 1
+    },
+    {
+        "id": 51,
+        "name": "Candidate 51",
+        "role": "HR Specialist",
+        "experience_years": 11,
+        "skills": [
+            "Teamwork",
+            "Communication",
+            "Scrum",
+            "Agile",
+            "Management",
+            "BERT",
+            "Docker"
+        ],
+        "summary": "A dedicated HR Specialist with 4 years of experience. Proficient in Teamwork, Communication, Scrum.",
+        "label": 0
+    },
+    {
+        "id": 52,
+        "name": "Candidate 52",
+        "role": "HR Specialist",
+        "experience_years": 2,
+        "skills": [
+            "Leadership",
+            "Teamwork",
+            "Agile",
+            "Management",
+            "Communication",
+            "Scrum",
+            "TensorFlow"
+        ],
+        "summary": "A dedicated HR Specialist with 3 years of experience. Proficient in Leadership, Teamwork, Agile.",
+        "label": 0
+    },
+    {
+        "id": 53,
+        "name": "Candidate 53",
+        "role": "HR Specialist",
+        "experience_years": 10,
+        "skills": [
+            "Agile",
+            "Teamwork",
+            "Communication",
+            "Leadership",
+            "SBERT",
+            "NLP"
+        ],
+        "summary": "A dedicated HR Specialist with 8 years of experience. Proficient in Agile, Teamwork, Communication.",
+        "label": 0
+    },
+    {
+        "id": 54,
+        "name": "Candidate 54",
+        "role": "Marketing Manager",
+        "experience_years": 11,
+        "skills": [
+            "Leadership",
+            "Scrum",
+            "Agile",
+            "Management",
+            "Kubernetes",
+            "SBERT"
+        ],
+        "summary": "A dedicated Marketing Manager with 12 years of experience. Proficient in Leadership, Scrum, Agile.",
+        "label": 0
+    },
+    {
+        "id": 55,
+        "name": "Candidate 55",
+        "role": "Data Scientist",
+        "experience_years": 7,
+        "skills": [
+            "NLP",
+            "API",
+            "BERT",
+            "TensorFlow",
+            "Docker",
+            "Kubernetes",
+            "Python",
+            "Management",
+            "Leadership"
+        ],
+        "summary": "A dedicated Data Scientist with 7 years of experience. Proficient in NLP, API, BERT.",
+        "label": 1
+    },
+    {
+        "id": 56,
+        "name": "Candidate 56",
+        "role": "Data Scientist",
+        "experience_years": 8,
+        "skills": [
+            "Machine Learning",
+            "BERT",
+            "TensorFlow",
+            "PyTorch",
+            "Python",
+            "NLP",
+            "Scrum"
+        ],
+        "summary": "A dedicated Data Scientist with 6 years of experience. Proficient in Machine Learning, BERT, TensorFlow.",
+        "label": 1
+    },
+    {
+        "id": 57,
+        "name": "Candidate 57",
+        "role": "Software Engineer",
+        "experience_years": 2,
+        "skills": [
+            "SQL",
+            "Machine Learning",
+            "TensorFlow",
+            "Kubernetes",
+            "PyTorch",
+            "NLP",
+            "Python",
+            "SBERT",
+            "Agile"
+        ],
+        "summary": "A dedicated Software Engineer with 2 years of experience. Proficient in SQL, Machine Learning, TensorFlow.",
+        "label": 1
+    },
+    {
+        "id": 58,
+        "name": "Candidate 58",
+        "role": "HR Specialist",
+        "experience_years": 11,
+        "skills": [
+            "Management",
+            "Teamwork",
+            "Scrum",
+            "Leadership"
+        ],
+        "summary": "A dedicated HR Specialist with 3 years of experience. Proficient in Management, Teamwork, Scrum.",
+        "label": 0
+    },
+    {
+        "id": 59,
+        "name": "Candidate 59",
+        "role": "Data Scientist",
+        "experience_years": 4,
+        "skills": [
+            "API",
+            "SQL",
+            "SBERT",
+            "Python",
+            "PyTorch",
+            "BERT",
+            "Machine Learning",
+            "Docker",
+            "Leadership",
+            "Management",
+            "Agile"
+        ],
+        "summary": "A dedicated Data Scientist with 8 years of experience. Proficient in API, SQL, SBERT.",
+        "label": 1
+    },
+    {
+        "id": 60,
+        "name": "Candidate 60",
+        "role": "Product Designer",
+        "experience_years": 9,
+        "skills": [
+            "Scrum",
+            "Communication",
+            "Agile",
+            "Teamwork"
+        ],
+        "summary": "A dedicated Product Designer with 8 years of experience. Proficient in Scrum, Communication, Agile.",
+        "label": 0
+    },
+    {
+        "id": 61,
+        "name": "Candidate 61",
+        "role": "Sales Executive",
+        "experience_years": 9,
+        "skills": [
+            "Communication",
+            "Leadership",
+            "Scrum",
+            "Management",
+            "API",
+            "Machine Learning"
+        ],
+        "summary": "A dedicated Sales Executive with 9 years of experience. Proficient in Communication, Leadership, Scrum.",
+        "label": 0
+    },
+    {
+        "id": 62,
+        "name": "Candidate 62",
+        "role": "Marketing Manager",
+        "experience_years": 2,
+        "skills": [
+            "Management",
+            "Agile",
+            "Leadership",
+            "Scrum",
+            "Teamwork"
+        ],
+        "summary": "A dedicated Marketing Manager with 10 years of experience. Proficient in Management, Agile, Leadership.",
+        "label": 0
+    },
+    {
+        "id": 63,
+        "name": "Candidate 63",
+        "role": "Data Scientist",
+        "experience_years": 7,
+        "skills": [
+            "SBERT",
+            "Python",
+            "Docker",
+            "SQL",
+            "NLP",
+            "Communication"
+        ],
+        "summary": "A dedicated Data Scientist with 15 years of experience. Proficient in SBERT, Python, Docker.",
+        "label": 1
+    },
+    {
+        "id": 64,
+        "name": "Candidate 64",
+        "role": "Sales Executive",
+        "experience_years": 6,
+        "skills": [
+            "Communication",
+            "Scrum",
+            "Leadership",
+            "Teamwork",
+            "Agile",
+            "Management",
+            "Python"
+        ],
+        "summary": "A dedicated Sales Executive with 4 years of experience. Proficient in Communication, Scrum, Leadership.",
+        "label": 0
+    },
+    {
+        "id": 65,
+        "name": "Candidate 65",
+        "role": "Marketing Manager",
+        "experience_years": 8,
+        "skills": [
+            "Teamwork",
+            "Communication",
+            "Agile",
+            "Management",
+            "Scrum"
+        ],
+        "summary": "A dedicated Marketing Manager with 2 years of experience. Proficient in Teamwork, Communication, Agile.",
+        "label": 0
+    },
+    {
+        "id": 66,
+        "name": "Candidate 66",
+        "role": "Product Designer",
+        "experience_years": 12,
+        "skills": [
+            "Agile",
+            "Scrum",
+            "Management",
+            "Leadership",
+            "Teamwork",
+            "TensorFlow",
+            "Machine Learning"
+        ],
+        "summary": "A dedicated Product Designer with 6 years of experience. Proficient in Agile, Scrum, Management.",
+        "label": 0
+    },
+    {
+        "id": 67,
+        "name": "Candidate 67",
+        "role": "DevOps Engineer",
+        "experience_years": 3,
+        "skills": [
+            "Docker",
+            "Python",
+            "Kubernetes",
+            "BERT",
+            "PyTorch",
+            "TensorFlow",
+            "NLP",
+            "SQL",
+            "Scrum"
+        ],
+        "summary": "A dedicated DevOps Engineer with 5 years of experience. Proficient in Docker, Python, Kubernetes.",
+        "label": 0
+    },
+    {
+        "id": 68,
+        "name": "Candidate 68",
+        "role": "Project Manager",
+        "experience_years": 12,
+        "skills": [
+            "Leadership",
+            "Management",
+            "Agile",
+            "Teamwork",
+            "Communication",
+            "Scrum"
+        ],
+        "summary": "A dedicated Project Manager with 12 years of experience. Proficient in Leadership, Management, Agile.",
+        "label": 0
+    },
+    {
+        "id": 69,
+        "name": "Candidate 69",
+        "role": "DevOps Engineer",
+        "experience_years": 1,
+        "skills": [
+            "API",
+            "BERT",
+            "Python",
+            "Docker",
+            "SQL",
+            "Machine Learning",
+            "Scrum"
+        ],
+        "summary": "A dedicated DevOps Engineer with 2 years of experience. Proficient in API, BERT, Python.",
+        "label": 0
+    },
+    {
+        "id": 70,
+        "name": "Candidate 70",
+        "role": "Product Designer",
+        "experience_years": 8,
+        "skills": [
+            "Management",
+            "Leadership",
+            "Communication",
+            "Scrum"
+        ],
+        "summary": "A dedicated Product Designer with 7 years of experience. Proficient in Management, Leadership, Communication.",
+        "label": 0
+    },
+    {
+        "id": 71,
+        "name": "Candidate 71",
+        "role": "Backend Developer",
+        "experience_years": 9,
+        "skills": [
+            "Docker",
+            "API",
+            "SQL",
+            "PyTorch",
+            "Machine Learning",
+            "TensorFlow",
+            "BERT",
+            "Agile",
+            "Leadership"
+        ],
+        "summary": "A dedicated Backend Developer with 14 years of experience. Proficient in Docker, API, SQL.",
+        "label": 1
+    },
+    {
+        "id": 72,
+        "name": "Candidate 72",
+        "role": "Product Designer",
+        "experience_years": 4,
+        "skills": [
+            "Leadership",
+            "Teamwork",
+            "Agile",
+            "Management",
+            "Communication",
+            "Scrum"
+        ],
+        "summary": "A dedicated Product Designer with 14 years of experience. Proficient in Leadership, Teamwork, Agile.",
+        "label": 0
+    },
+    {
+        "id": 73,
+        "name": "Candidate 73",
+        "role": "Software Engineer",
+        "experience_years": 2,
+        "skills": [
+            "Python",
+            "TensorFlow",
+            "SQL",
+            "SBERT",
+            "Docker",
+            "Machine Learning",
+            "BERT",
+            "Teamwork",
+            "Leadership",
+            "Management"
+        ],
+        "summary": "A dedicated Software Engineer with 12 years of experience. Proficient in Python, TensorFlow, SQL.",
+        "label": 1
+    },
+    {
+        "id": 74,
+        "name": "Candidate 74",
+        "role": "HR Specialist",
+        "experience_years": 10,
+        "skills": [
+            "Leadership",
+            "Communication",
+            "Management",
+            "Scrum"
+        ],
+        "summary": "A dedicated HR Specialist with 7 years of experience. Proficient in Leadership, Communication, Management.",
+        "label": 0
+    },
+    {
+        "id": 75,
+        "name": "Candidate 75",
+        "role": "DevOps Engineer",
+        "experience_years": 14,
+        "skills": [
+            "Docker",
+            "Kubernetes",
+            "Python",
+            "TensorFlow",
+            "PyTorch",
+            "SBERT",
+            "BERT",
+            "NLP",
+            "Scrum"
+        ],
+        "summary": "A dedicated DevOps Engineer with 14 years of experience. Proficient in Docker, Kubernetes, Python.",
+        "label": 0
+    },
+    {
+        "id": 76,
+        "name": "Candidate 76",
+        "role": "Marketing Manager",
+        "experience_years": 8,
+        "skills": [
+            "Communication",
+            "Agile",
+            "Leadership",
+            "Scrum",
+            "Teamwork",
+            "Management"
+        ],
+        "summary": "A dedicated Marketing Manager with 14 years of experience. Proficient in Communication, Agile, Leadership.",
+        "label": 0
+    },
+    {
+        "id": 77,
+        "name": "Candidate 77",
+        "role": "Marketing Manager",
+        "experience_years": 7,
+        "skills": [
+            "Agile",
+            "Communication",
+            "Management",
+            "Scrum",
+            "Leadership",
+            "Teamwork",
+            "PyTorch"
+        ],
+        "summary": "A dedicated Marketing Manager with 8 years of experience. Proficient in Agile, Communication, Management.",
+        "label": 0
+    },
+    {
+        "id": 78,
+        "name": "Candidate 78",
+        "role": "Frontend Developer",
+        "experience_years": 4,
+        "skills": [
+            "Communication",
+            "Management",
+            "Teamwork",
+            "Agile",
+            "Python"
+        ],
+        "summary": "A dedicated Frontend Developer with 15 years of experience. Proficient in Communication, Management, Teamwork.",
+        "label": 0
+    },
+    {
+        "id": 79,
+        "name": "Candidate 79",
+        "role": "Product Designer",
+        "experience_years": 13,
+        "skills": [
+            "Management",
+            "Teamwork",
+            "Agile",
+            "Scrum",
+            "Communication",
+            "Leadership",
+            "Machine Learning"
+        ],
+        "summary": "A dedicated Product Designer with 8 years of experience. Proficient in Management, Teamwork, Agile.",
+        "label": 0
+    },
+    {
+        "id": 80,
+        "name": "Candidate 80",
+        "role": "Project Manager",
+        "experience_years": 6,
+        "skills": [
+            "Scrum",
+            "Management",
+            "Agile",
+            "Leadership",
+            "Teamwork",
+            "Communication",
+            "Kubernetes",
+            "Docker"
+        ],
+        "summary": "A dedicated Project Manager with 12 years of experience. Proficient in Scrum, Management, Agile.",
+        "label": 0
+    },
+    {
+        "id": 81,
+        "name": "Candidate 81",
+        "role": "Project Manager",
+        "experience_years": 10,
+        "skills": [
+            "Scrum",
+            "Leadership",
+            "Management",
+            "Communication",
+            "Teamwork",
+            "PyTorch"
+        ],
+        "summary": "A dedicated Project Manager with 8 years of experience. Proficient in Scrum, Leadership, Management.",
+        "label": 0
+    },
+    {
+        "id": 82,
+        "name": "Candidate 82",
+        "role": "Software Engineer",
+        "experience_years": 14,
+        "skills": [
+            "SBERT",
+            "Kubernetes",
+            "Python",
+            "Docker",
+            "PyTorch",
+            "SQL",
+            "Scrum",
+            "Leadership",
+            "Agile"
+        ],
+        "summary": "A dedicated Software Engineer with 13 years of experience. Proficient in SBERT, Kubernetes, Python.",
+        "label": 1
+    },
+    {
+        "id": 83,
+        "name": "Candidate 83",
+        "role": "Sales Executive",
+        "experience_years": 6,
+        "skills": [
+            "Agile",
+            "Teamwork",
+            "Communication",
+            "Scrum",
+            "Leadership"
+        ],
+        "summary": "A dedicated Sales Executive with 15 years of experience. Proficient in Agile, Teamwork, Communication.",
+        "label": 0
+    },
+    {
+        "id": 84,
+        "name": "Candidate 84",
+        "role": "Data Scientist",
+        "experience_years": 11,
+        "skills": [
+            "SBERT",
+            "SQL",
+            "TensorFlow",
+            "BERT",
+            "NLP",
+            "Scrum",
+            "Teamwork",
+            "Management"
+        ],
+        "summary": "A dedicated Data Scientist with 2 years of experience. Proficient in SBERT, SQL, TensorFlow.",
+        "label": 1
+    },
+    {
+        "id": 85,
+        "name": "Candidate 85",
+        "role": "Project Manager",
+        "experience_years": 9,
+        "skills": [
+            "Leadership",
+            "Management",
+            "Communication",
+            "Agile",
+            "Scrum",
+            "PyTorch"
+        ],
+        "summary": "A dedicated Project Manager with 2 years of experience. Proficient in Leadership, Management, Communication.",
+        "label": 0
+    },
+    {
+        "id": 86,
+        "name": "Candidate 86",
+        "role": "Project Manager",
+        "experience_years": 7,
+        "skills": [
+            "Management",
+            "Agile",
+            "Teamwork",
+            "Scrum",
+            "TensorFlow",
+            "Machine Learning"
+        ],
+        "summary": "A dedicated Project Manager with 5 years of experience. Proficient in Management, Agile, Teamwork.",
+        "label": 0
+    },
+    {
+        "id": 87,
+        "name": "Candidate 87",
+        "role": "Product Designer",
+        "experience_years": 11,
+        "skills": [
+            "Communication",
+            "Scrum",
+            "Leadership",
+            "Agile"
+        ],
+        "summary": "A dedicated Product Designer with 5 years of experience. Proficient in Communication, Scrum, Leadership.",
+        "label": 0
+    },
+    {
+        "id": 88,
+        "name": "Candidate 88",
+        "role": "Project Manager",
+        "experience_years": 5,
+        "skills": [
+            "Scrum",
+            "Agile",
+            "Communication",
+            "Leadership"
+        ],
+        "summary": "A dedicated Project Manager with 7 years of experience. Proficient in Scrum, Agile, Communication.",
+        "label": 0
+    },
+    {
+        "id": 89,
+        "name": "Candidate 89",
+        "role": "Data Scientist",
+        "experience_years": 15,
+        "skills": [
+            "TensorFlow",
+            "SQL",
+            "Kubernetes",
+            "Machine Learning",
+            "PyTorch",
+            "API",
+            "Docker",
+            "SBERT",
+            "Teamwork",
+            "Agile",
+            "Management"
+        ],
+        "summary": "A dedicated Data Scientist with 15 years of experience. Proficient in TensorFlow, SQL, Kubernetes.",
+        "label": 1
+    },
+    {
+        "id": 90,
+        "name": "Candidate 90",
+        "role": "Software Engineer",
+        "experience_years": 3,
+        "skills": [
+            "SBERT",
+            "API",
+            "Machine Learning",
+            "Python",
+            "TensorFlow",
+            "Kubernetes",
+            "SQL",
+            "Management",
+            "Communication"
+        ],
+        "summary": "A dedicated Software Engineer with 7 years of experience. Proficient in SBERT, API, Machine Learning.",
+        "label": 1
+    },
+    {
+        "id": 91,
+        "name": "Candidate 91",
+        "role": "Backend Developer",
+        "experience_years": 12,
+        "skills": [
+            "SBERT",
+            "Docker",
+            "BERT",
+            "Machine Learning",
+            "NLP",
+            "Agile",
+            "Communication"
+        ],
+        "summary": "A dedicated Backend Developer with 4 years of experience. Proficient in SBERT, Docker, BERT.",
+        "label": 1
+    },
+    {
+        "id": 92,
+        "name": "Candidate 92",
+        "role": "Frontend Developer",
+        "experience_years": 1,
+        "skills": [
+            "Leadership",
+            "Teamwork",
+            "Management",
+            "Communication",
+            "Agile",
+            "Scrum",
+            "BERT"
+        ],
+        "summary": "A dedicated Frontend Developer with 1 years of experience. Proficient in Leadership, Teamwork, Management.",
+        "label": 0
+    },
+    {
+        "id": 93,
+        "name": "Candidate 93",
+        "role": "Product Designer",
+        "experience_years": 12,
+        "skills": [
+            "Management",
+            "Teamwork",
+            "Agile",
+            "Communication"
+        ],
+        "summary": "A dedicated Product Designer with 2 years of experience. Proficient in Management, Teamwork, Agile.",
+        "label": 0
+    },
+    {
+        "id": 94,
+        "name": "Candidate 94",
+        "role": "Marketing Manager",
+        "experience_years": 14,
+        "skills": [
+            "Agile",
+            "Management",
+            "Leadership",
+            "Teamwork",
+            "Communication"
+        ],
+        "summary": "A dedicated Marketing Manager with 14 years of experience. Proficient in Agile, Management, Leadership.",
+        "label": 0
+    },
+    {
+        "id": 95,
+        "name": "Candidate 95",
+        "role": "Software Engineer",
+        "experience_years": 5,
+        "skills": [
+            "Kubernetes",
+            "Machine Learning",
+            "BERT",
+            "NLP",
+            "Docker",
+            "Management",
+            "Teamwork"
+        ],
+        "summary": "A dedicated Software Engineer with 15 years of experience. Proficient in Kubernetes, Machine Learning, BERT.",
+        "label": 1
+    },
+    {
+        "id": 96,
+        "name": "Candidate 96",
+        "role": "Product Designer",
+        "experience_years": 5,
+        "skills": [
+            "Communication",
+            "Leadership",
+            "Teamwork",
+            "Agile",
+            "Scrum",
+            "Management",
+            "Docker",
+            "TensorFlow"
+        ],
+        "summary": "A dedicated Product Designer with 2 years of experience. Proficient in Communication, Leadership, Teamwork.",
+        "label": 0
+    },
+    {
+        "id": 97,
+        "name": "Candidate 97",
+        "role": "Sales Executive",
+        "experience_years": 6,
+        "skills": [
+            "Agile",
+            "Leadership",
+            "Communication",
+            "Teamwork",
+            "Management",
+            "Scrum"
+        ],
+        "summary": "A dedicated Sales Executive with 6 years of experience. Proficient in Agile, Leadership, Communication.",
+        "label": 0
+    },
+    {
+        "id": 98,
+        "name": "Candidate 98",
+        "role": "Frontend Developer",
+        "experience_years": 9,
+        "skills": [
+            "Management",
+            "Scrum",
+            "Teamwork",
+            "Agile",
+            "PyTorch"
+        ],
+        "summary": "A dedicated Frontend Developer with 5 years of experience. Proficient in Management, Scrum, Teamwork.",
+        "label": 0
+    },
+    {
+        "id": 99,
+        "name": "Candidate 99",
+        "role": "HR Specialist",
+        "experience_years": 10,
+        "skills": [
+            "Scrum",
+            "Agile",
+            "Management",
+            "Teamwork",
+            "Communication",
+            "Leadership"
+        ],
+        "summary": "A dedicated HR Specialist with 5 years of experience. Proficient in Scrum, Agile, Management.",
+        "label": 0
+    },
+    {
+        "id": 100,
+        "name": "Candidate 100",
+        "role": "Marketing Manager",
+        "experience_years": 7,
+        "skills": [
+            "Leadership",
+            "Communication",
+            "Teamwork",
+            "Agile",
+            "Management",
+            "SQL"
+        ],
+        "summary": "A dedicated Marketing Manager with 2 years of experience. Proficient in Leadership, Communication, Teamwork.",
+        "label": 0
+    },
+    {
+        "id": 101,
+        "name": "Candidate 101",
+        "role": "Frontend Developer",
+        "experience_years": 2,
+        "skills": [
+            "Scrum",
+            "Agile",
+            "Communication",
+            "Leadership",
+            "BERT"
+        ],
+        "summary": "A dedicated Frontend Developer with 9 years of experience. Proficient in Scrum, Agile, Communication.",
+        "label": 0
+    },
+    {
+        "id": 102,
+        "name": "Candidate 102",
+        "role": "Backend Developer",
+        "experience_years": 8,
+        "skills": [
+            "NLP",
+            "Docker",
+            "Kubernetes",
+            "SBERT",
+            "PyTorch",
+            "BERT",
+            "Python",
+            "Management",
+            "Leadership",
+            "Teamwork"
+        ],
+        "summary": "A dedicated Backend Developer with 8 years of experience. Proficient in NLP, Docker, Kubernetes.",
+        "label": 1
+    },
+    {
+        "id": 103,
+        "name": "Candidate 103",
+        "role": "HR Specialist",
+        "experience_years": 15,
+        "skills": [
+            "Communication",
+            "Agile",
+            "Leadership",
+            "Teamwork"
+        ],
+        "summary": "A dedicated HR Specialist with 7 years of experience. Proficient in Communication, Agile, Leadership.",
+        "label": 0
+    },
+    {
+        "id": 104,
+        "name": "Candidate 104",
+        "role": "Backend Developer",
+        "experience_years": 12,
+        "skills": [
+            "SQL",
+            "PyTorch",
+            "API",
+            "Machine Learning",
+            "SBERT",
+            "Kubernetes",
+            "Communication",
+            "Management"
+        ],
+        "summary": "A dedicated Backend Developer with 6 years of experience. Proficient in SQL, PyTorch, API.",
+        "label": 1
+    },
+    {
+        "id": 105,
+        "name": "Candidate 105",
+        "role": "Project Manager",
+        "experience_years": 4,
+        "skills": [
+            "Management",
+            "Leadership",
+            "Scrum",
+            "Agile",
+            "Teamwork",
+            "Communication",
+            "PyTorch"
+        ],
+        "summary": "A dedicated Project Manager with 4 years of experience. Proficient in Management, Leadership, Scrum.",
+        "label": 0
+    },
+    {
+        "id": 106,
+        "name": "Candidate 106",
+        "role": "Backend Developer",
+        "experience_years": 2,
+        "skills": [
+            "SQL",
+            "Docker",
+            "API",
+            "Kubernetes",
+            "Scrum"
+        ],
+        "summary": "A dedicated Backend Developer with 13 years of experience. Proficient in SQL, Docker, API.",
+        "label": 1
+    },
+    {
+        "id": 107,
+        "name": "Candidate 107",
+        "role": "Backend Developer",
+        "experience_years": 13,
+        "skills": [
+            "API",
+            "Docker",
+            "TensorFlow",
+            "BERT",
+            "SBERT",
+            "NLP",
+            "Teamwork"
+        ],
+        "summary": "A dedicated Backend Developer with 15 years of experience. Proficient in API, Docker, TensorFlow.",
+        "label": 1
+    },
+    {
+        "id": 108,
+        "name": "Candidate 108",
+        "role": "Project Manager",
+        "experience_years": 15,
+        "skills": [
+            "Communication",
+            "Leadership",
+            "Teamwork",
+            "Management",
+            "Scrum",
+            "Agile",
+            "Docker"
+        ],
+        "summary": "A dedicated Project Manager with 6 years of experience. Proficient in Communication, Leadership, Teamwork.",
+        "label": 0
+    },
+    {
+        "id": 109,
+        "name": "Candidate 109",
+        "role": "Project Manager",
+        "experience_years": 2,
+        "skills": [
+            "Leadership",
+            "Management",
+            "Agile",
+            "Teamwork",
+            "Scrum",
+            "Communication",
+            "Docker"
+        ],
+        "summary": "A dedicated Project Manager with 10 years of experience. Proficient in Leadership, Management, Agile.",
+        "label": 0
+    },
+    {
+        "id": 110,
+        "name": "Candidate 110",
+        "role": "Project Manager",
+        "experience_years": 8,
+        "skills": [
+            "Communication",
+            "Teamwork",
+            "Agile",
+            "Scrum",
+            "Management",
+            "Leadership"
+        ],
+        "summary": "A dedicated Project Manager with 12 years of experience. Proficient in Communication, Teamwork, Agile.",
+        "label": 0
+    },
+    {
+        "id": 111,
+        "name": "Candidate 111",
+        "role": "Backend Developer",
+        "experience_years": 11,
+        "skills": [
+            "Machine Learning",
+            "PyTorch",
+            "API",
+            "Kubernetes",
+            "TensorFlow",
+            "Python",
+            "BERT",
+            "SQL",
+            "Leadership"
+        ],
+        "summary": "A dedicated Backend Developer with 1 years of experience. Proficient in Machine Learning, PyTorch, API.",
+        "label": 1
+    },
+    {
+        "id": 112,
+        "name": "Candidate 112",
+        "role": "Sales Executive",
+        "experience_years": 5,
+        "skills": [
+            "Management",
+            "Communication",
+            "Scrum",
+            "Teamwork",
+            "Agile",
+            "Leadership",
+            "Machine Learning"
+        ],
+        "summary": "A dedicated Sales Executive with 14 years of experience. Proficient in Management, Communication, Scrum.",
+        "label": 0
+    },
+    {
+        "id": 113,
+        "name": "Candidate 113",
+        "role": "HR Specialist",
+        "experience_years": 14,
+        "skills": [
+            "Scrum",
+            "Leadership",
+            "Communication",
+            "Management",
+            "Agile",
+            "BERT",
+            "SQL"
+        ],
+        "summary": "A dedicated HR Specialist with 2 years of experience. Proficient in Scrum, Leadership, Communication.",
+        "label": 0
+    },
+    {
+        "id": 114,
+        "name": "Candidate 114",
+        "role": "Marketing Manager",
+        "experience_years": 13,
+        "skills": [
+            "Agile",
+            "Leadership",
+            "Management",
+            "Scrum"
+        ],
+        "summary": "A dedicated Marketing Manager with 12 years of experience. Proficient in Agile, Leadership, Management.",
+        "label": 0
+    },
+    {
+        "id": 115,
+        "name": "Candidate 115",
+        "role": "Software Engineer",
+        "experience_years": 8,
+        "skills": [
+            "API",
+            "BERT",
+            "TensorFlow",
+            "SBERT",
+            "Kubernetes",
+            "Scrum"
+        ],
+        "summary": "A dedicated Software Engineer with 9 years of experience. Proficient in API, BERT, TensorFlow.",
+        "label": 1
+    },
+    {
+        "id": 116,
+        "name": "Candidate 116",
+        "role": "Sales Executive",
+        "experience_years": 9,
+        "skills": [
+            "Communication",
+            "Leadership",
+            "Scrum",
+            "Agile",
+            "NLP",
+            "SQL"
+        ],
+        "summary": "A dedicated Sales Executive with 8 years of experience. Proficient in Communication, Leadership, Scrum.",
+        "label": 0
+    },
+    {
+        "id": 117,
+        "name": "Candidate 117",
+        "role": "Software Engineer",
+        "experience_years": 7,
+        "skills": [
+            "NLP",
+            "SBERT",
+            "BERT",
+            "API",
+            "Machine Learning",
+            "Teamwork",
+            "Agile"
+        ],
+        "summary": "A dedicated Software Engineer with 12 years of experience. Proficient in NLP, SBERT, BERT.",
+        "label": 1
+    },
+    {
+        "id": 118,
+        "name": "Candidate 118",
+        "role": "Product Designer",
+        "experience_years": 14,
+        "skills": [
+            "Agile",
+            "Teamwork",
+            "Communication",
+            "Leadership",
+            "Scrum"
+        ],
+        "summary": "A dedicated Product Designer with 4 years of experience. Proficient in Agile, Teamwork, Communication.",
+        "label": 0
+    },
+    {
+        "id": 119,
+        "name": "Candidate 119",
+        "role": "DevOps Engineer",
+        "experience_years": 8,
+        "skills": [
+            "Docker",
+            "NLP",
+            "BERT",
+            "Python",
+            "Kubernetes",
+            "Machine Learning",
+            "API",
+            "Teamwork"
+        ],
+        "summary": "A dedicated DevOps Engineer with 13 years of experience. Proficient in Docker, NLP, BERT.",
+        "label": 0
+    },
+    {
+        "id": 120,
+        "name": "Candidate 120",
+        "role": "DevOps Engineer",
+        "experience_years": 10,
+        "skills": [
+            "TensorFlow",
+            "NLP",
+            "SQL",
+            "BERT",
+            "Docker",
+            "SBERT",
+            "Python",
+            "Management"
+        ],
+        "summary": "A dedicated DevOps Engineer with 11 years of experience. Proficient in TensorFlow, NLP, SQL.",
+        "label": 0
+    },
+    {
+        "id": 121,
+        "name": "Candidate 121",
+        "role": "Product Designer",
+        "experience_years": 14,
+        "skills": [
+            "Teamwork",
+            "Communication",
+            "Agile",
+            "Leadership"
+        ],
+        "summary": "A dedicated Product Designer with 3 years of experience. Proficient in Teamwork, Communication, Agile.",
+        "label": 0
+    },
+    {
+        "id": 122,
+        "name": "Candidate 122",
+        "role": "Product Designer",
+        "experience_years": 2,
+        "skills": [
+            "Communication",
+            "Leadership",
+            "Agile",
+            "Teamwork"
+        ],
+        "summary": "A dedicated Product Designer with 10 years of experience. Proficient in Communication, Leadership, Agile.",
+        "label": 0
+    },
+    {
+        "id": 123,
+        "name": "Candidate 123",
+        "role": "Data Scientist",
+        "experience_years": 15,
+        "skills": [
+            "NLP",
+            "API",
+            "SBERT",
+            "BERT",
+            "Communication",
+            "Teamwork",
+            "Scrum"
+        ],
+        "summary": "A dedicated Data Scientist with 4 years of experience. Proficient in NLP, API, SBERT.",
+        "label": 1
+    },
+    {
+        "id": 124,
+        "name": "Candidate 124",
+        "role": "HR Specialist",
+        "experience_years": 15,
+        "skills": [
+            "Scrum",
+            "Communication",
+            "Leadership",
+            "Management",
+            "Teamwork",
+            "Agile",
+            "SBERT",
+            "TensorFlow"
+        ],
+        "summary": "A dedicated HR Specialist with 7 years of experience. Proficient in Scrum, Communication, Leadership.",
+        "label": 0
+    },
+    {
+        "id": 125,
+        "name": "Candidate 125",
+        "role": "HR Specialist",
+        "experience_years": 3,
+        "skills": [
+            "Scrum",
+            "Teamwork",
+            "Management",
+            "Communication",
+            "Agile",
+            "Docker",
+            "API"
+        ],
+        "summary": "A dedicated HR Specialist with 3 years of experience. Proficient in Scrum, Teamwork, Management.",
+        "label": 0
+    },
+    {
+        "id": 126,
+        "name": "Candidate 126",
+        "role": "Software Engineer",
+        "experience_years": 10,
+        "skills": [
+            "NLP",
+            "Docker",
+            "Machine Learning",
+            "BERT",
+            "SBERT",
+            "Kubernetes",
+            "SQL",
+            "TensorFlow",
+            "Teamwork",
+            "Management"
+        ],
+        "summary": "A dedicated Software Engineer with 10 years of experience. Proficient in NLP, Docker, Machine Learning.",
+        "label": 1
+    },
+    {
+        "id": 127,
+        "name": "Candidate 127",
+        "role": "Backend Developer",
+        "experience_years": 2,
+        "skills": [
+            "API",
+            "Docker",
+            "Kubernetes",
+            "Python",
+            "Leadership"
+        ],
+        "summary": "A dedicated Backend Developer with 12 years of experience. Proficient in API, Docker, Kubernetes.",
+        "label": 1
+    },
+    {
+        "id": 128,
+        "name": "Candidate 128",
+        "role": "Frontend Developer",
+        "experience_years": 15,
+        "skills": [
+            "Teamwork",
+            "Scrum",
+            "Communication",
+            "Management",
+            "Leadership",
+            "Agile"
+        ],
+        "summary": "A dedicated Frontend Developer with 7 years of experience. Proficient in Teamwork, Scrum, Communication.",
+        "label": 0
+    },
+    {
+        "id": 129,
+        "name": "Candidate 129",
+        "role": "Project Manager",
+        "experience_years": 14,
+        "skills": [
+            "Communication",
+            "Leadership",
+            "Teamwork",
+            "Scrum",
+            "Agile",
+            "Management",
+            "PyTorch",
+            "BERT"
+        ],
+        "summary": "A dedicated Project Manager with 13 years of experience. Proficient in Communication, Leadership, Teamwork.",
+        "label": 0
+    },
+    {
+        "id": 130,
+        "name": "Candidate 130",
+        "role": "Sales Executive",
+        "experience_years": 3,
+        "skills": [
+            "Communication",
+            "Agile",
+            "Teamwork",
+            "Scrum",
+            "NLP",
+            "SQL"
+        ],
+        "summary": "A dedicated Sales Executive with 13 years of experience. Proficient in Communication, Agile, Teamwork.",
+        "label": 0
+    },
+    {
+        "id": 131,
+        "name": "Candidate 131",
+        "role": "Sales Executive",
+        "experience_years": 7,
+        "skills": [
+            "Teamwork",
+            "Management",
+            "Communication",
+            "Leadership"
+        ],
+        "summary": "A dedicated Sales Executive with 7 years of experience. Proficient in Teamwork, Management, Communication.",
+        "label": 0
+    },
+    {
+        "id": 132,
+        "name": "Candidate 132",
+        "role": "Backend Developer",
+        "experience_years": 5,
+        "skills": [
+            "API",
+            "SBERT",
+            "Machine Learning",
+            "Kubernetes",
+            "Python",
+            "PyTorch",
+            "Teamwork",
+            "Agile"
+        ],
+        "summary": "A dedicated Backend Developer with 6 years of experience. Proficient in API, SBERT, Machine Learning.",
+        "label": 1
+    },
+    {
+        "id": 133,
+        "name": "Candidate 133",
+        "role": "Project Manager",
+        "experience_years": 7,
+        "skills": [
+            "Agile",
+            "Scrum",
+            "Teamwork",
+            "Communication",
+            "Python"
+        ],
+        "summary": "A dedicated Project Manager with 10 years of experience. Proficient in Agile, Scrum, Teamwork.",
+        "label": 0
+    },
+    {
+        "id": 134,
+        "name": "Candidate 134",
+        "role": "Sales Executive",
+        "experience_years": 13,
+        "skills": [
+            "Agile",
+            "Teamwork",
+            "Communication",
+            "Management",
+            "Leadership",
+            "Scrum"
+        ],
+        "summary": "A dedicated Sales Executive with 10 years of experience. Proficient in Agile, Teamwork, Communication.",
+        "label": 0
+    },
+    {
+        "id": 135,
+        "name": "Candidate 135",
+        "role": "DevOps Engineer",
+        "experience_years": 8,
+        "skills": [
+            "BERT",
+            "TensorFlow",
+            "SQL",
+            "SBERT",
+            "Machine Learning",
+            "API",
+            "Docker",
+            "Teamwork",
+            "Communication",
+            "Leadership"
+        ],
+        "summary": "A dedicated DevOps Engineer with 6 years of experience. Proficient in BERT, TensorFlow, SQL.",
+        "label": 0
+    },
+    {
+        "id": 136,
+        "name": "Candidate 136",
+        "role": "Data Scientist",
+        "experience_years": 9,
+        "skills": [
+            "BERT",
+            "TensorFlow",
+            "PyTorch",
+            "SBERT",
+            "Docker",
+            "SQL",
+            "Communication"
+        ],
+        "summary": "A dedicated Data Scientist with 4 years of experience. Proficient in BERT, TensorFlow, PyTorch.",
+        "label": 1
+    },
+    {
+        "id": 137,
+        "name": "Candidate 137",
+        "role": "Sales Executive",
+        "experience_years": 13,
+        "skills": [
+            "Communication",
+            "Scrum",
+            "Agile",
+            "Teamwork",
+            "Leadership",
+            "Machine Learning",
+            "PyTorch"
+        ],
+        "summary": "A dedicated Sales Executive with 9 years of experience. Proficient in Communication, Scrum, Agile.",
+        "label": 0
+    },
+    {
+        "id": 138,
+        "name": "Candidate 138",
+        "role": "Product Designer",
+        "experience_years": 11,
+        "skills": [
+            "Agile",
+            "Management",
+            "Leadership",
+            "Scrum"
+        ],
+        "summary": "A dedicated Product Designer with 10 years of experience. Proficient in Agile, Management, Leadership.",
+        "label": 0
+    },
+    {
+        "id": 139,
+        "name": "Candidate 139",
+        "role": "Backend Developer",
+        "experience_years": 10,
+        "skills": [
+            "TensorFlow",
+            "API",
+            "SBERT",
+            "Docker",
+            "NLP",
+            "PyTorch",
+            "Python",
+            "Communication",
+            "Scrum",
+            "Agile"
+        ],
+        "summary": "A dedicated Backend Developer with 11 years of experience. Proficient in TensorFlow, API, SBERT.",
+        "label": 1
+    },
+    {
+        "id": 140,
+        "name": "Candidate 140",
+        "role": "Marketing Manager",
+        "experience_years": 11,
+        "skills": [
+            "Teamwork",
+            "Management",
+            "Agile",
+            "Communication",
+            "BERT"
+        ],
+        "summary": "A dedicated Marketing Manager with 11 years of experience. Proficient in Teamwork, Management, Agile.",
+        "label": 0
+    },
+    {
+        "id": 141,
+        "name": "Candidate 141",
+        "role": "Project Manager",
+        "experience_years": 11,
+        "skills": [
+            "Teamwork",
+            "Agile",
+            "Management",
+            "Scrum",
+            "Communication",
+            "Leadership"
+        ],
+        "summary": "A dedicated Project Manager with 2 years of experience. Proficient in Teamwork, Agile, Management.",
+        "label": 0
+    },
+    {
+        "id": 142,
+        "name": "Candidate 142",
+        "role": "HR Specialist",
+        "experience_years": 9,
+        "skills": [
+            "Scrum",
+            "Agile",
+            "Teamwork",
+            "Leadership",
+            "API"
+        ],
+        "summary": "A dedicated HR Specialist with 9 years of experience. Proficient in Scrum, Agile, Teamwork.",
+        "label": 0
+    },
+    {
+        "id": 143,
+        "name": "Candidate 143",
+        "role": "Marketing Manager",
+        "experience_years": 1,
+        "skills": [
+            "Leadership",
+            "Scrum",
+            "Agile",
+            "Communication",
+            "Management",
+            "Teamwork",
+            "SBERT"
+        ],
+        "summary": "A dedicated Marketing Manager with 15 years of experience. Proficient in Leadership, Scrum, Agile.",
+        "label": 0
+    },
+    {
+        "id": 144,
+        "name": "Candidate 144",
+        "role": "Software Engineer",
+        "experience_years": 12,
+        "skills": [
+            "Python",
+            "SQL",
+            "SBERT",
+            "NLP",
+            "API",
+            "Machine Learning",
+            "TensorFlow",
+            "Docker",
+            "Management"
+        ],
+        "summary": "A dedicated Software Engineer with 9 years of experience. Proficient in Python, SQL, SBERT.",
+        "label": 1
+    },
+    {
+        "id": 145,
+        "name": "Candidate 145",
+        "role": "Backend Developer",
+        "experience_years": 13,
+        "skills": [
+            "Kubernetes",
+            "Python",
+            "API",
+            "PyTorch",
+            "Communication",
+            "Scrum"
+        ],
+        "summary": "A dedicated Backend Developer with 5 years of experience. Proficient in Kubernetes, Python, API.",
+        "label": 1
+    },
+    {
+        "id": 146,
+        "name": "Candidate 146",
+        "role": "Software Engineer",
+        "experience_years": 7,
+        "skills": [
+            "Docker",
+            "TensorFlow",
+            "API",
+            "Machine Learning",
+            "Python",
+            "Management",
+            "Scrum",
+            "Communication"
+        ],
+        "summary": "A dedicated Software Engineer with 2 years of experience. Proficient in Docker, TensorFlow, API.",
+        "label": 1
+    },
+    {
+        "id": 147,
+        "name": "Candidate 147",
+        "role": "HR Specialist",
+        "experience_years": 5,
+        "skills": [
+            "Agile",
+            "Leadership",
+            "Communication",
+            "Management",
+            "Teamwork",
+            "Scrum"
+        ],
+        "summary": "A dedicated HR Specialist with 14 years of experience. Proficient in Agile, Leadership, Communication.",
+        "label": 0
+    },
+    {
+        "id": 148,
+        "name": "Candidate 148",
+        "role": "Marketing Manager",
+        "experience_years": 5,
+        "skills": [
+            "Management",
+            "Leadership",
+            "Teamwork",
+            "Scrum",
+            "Communication"
+        ],
+        "summary": "A dedicated Marketing Manager with 4 years of experience. Proficient in Management, Leadership, Teamwork.",
+        "label": 0
+    },
+    {
+        "id": 149,
+        "name": "Candidate 149",
+        "role": "HR Specialist",
+        "experience_years": 8,
+        "skills": [
+            "Agile",
+            "Scrum",
+            "Teamwork",
+            "Management",
+            "Communication"
+        ],
+        "summary": "A dedicated HR Specialist with 2 years of experience. Proficient in Agile, Scrum, Teamwork.",
+        "label": 0
+    },
+    {
+        "id": 150,
+        "name": "Candidate 150",
+        "role": "Frontend Developer",
+        "experience_years": 12,
+        "skills": [
+            "Agile",
+            "Communication",
+            "Scrum",
+            "Leadership",
+            "Teamwork",
+            "Management",
+            "SQL",
+            "Python"
+        ],
+        "summary": "A dedicated Frontend Developer with 8 years of experience. Proficient in Agile, Communication, Scrum.",
+        "label": 0
+    },
+    {
+        "id": 151,
+        "name": "Candidate 151",
+        "role": "DevOps Engineer",
+        "experience_years": 6,
+        "skills": [
+            "TensorFlow",
+            "Kubernetes",
+            "NLP",
+            "SBERT",
+            "BERT",
+            "PyTorch",
+            "Leadership",
+            "Agile"
+        ],
+        "summary": "A dedicated DevOps Engineer with 4 years of experience. Proficient in TensorFlow, Kubernetes, NLP.",
+        "label": 0
+    },
+    {
+        "id": 152,
+        "name": "Candidate 152",
+        "role": "Frontend Developer",
+        "experience_years": 9,
+        "skills": [
+            "Agile",
+            "Management",
+            "Teamwork",
+            "Leadership",
+            "BERT"
+        ],
+        "summary": "A dedicated Frontend Developer with 4 years of experience. Proficient in Agile, Management, Teamwork.",
+        "label": 0
+    },
+    {
+        "id": 153,
+        "name": "Candidate 153",
+        "role": "Project Manager",
+        "experience_years": 7,
+        "skills": [
+            "Communication",
+            "Management",
+            "Teamwork",
+            "Agile",
+            "SBERT",
+            "BERT"
+        ],
+        "summary": "A dedicated Project Manager with 15 years of experience. Proficient in Communication, Management, Teamwork.",
+        "label": 0
+    },
+    {
+        "id": 154,
+        "name": "Candidate 154",
+        "role": "DevOps Engineer",
+        "experience_years": 5,
+        "skills": [
+            "Python",
+            "BERT",
+            "PyTorch",
+            "Kubernetes",
+            "Management",
+            "Agile"
+        ],
+        "summary": "A dedicated DevOps Engineer with 14 years of experience. Proficient in Python, BERT, PyTorch.",
+        "label": 0
+    },
+    {
+        "id": 155,
+        "name": "Candidate 155",
+        "role": "Frontend Developer",
+        "experience_years": 10,
+        "skills": [
+            "Communication",
+            "Scrum",
+            "Teamwork",
+            "Leadership"
+        ],
+        "summary": "A dedicated Frontend Developer with 12 years of experience. Proficient in Communication, Scrum, Teamwork.",
+        "label": 0
+    },
+    {
+        "id": 156,
+        "name": "Candidate 156",
+        "role": "Project Manager",
+        "experience_years": 7,
+        "skills": [
+            "Teamwork",
+            "Communication",
+            "Management",
+            "Leadership",
+            "Scrum",
+            "Agile"
+        ],
+        "summary": "A dedicated Project Manager with 6 years of experience. Proficient in Teamwork, Communication, Management.",
+        "label": 0
+    },
+    {
+        "id": 157,
+        "name": "Candidate 157",
+        "role": "Product Designer",
+        "experience_years": 13,
+        "skills": [
+            "Agile",
+            "Leadership",
+            "Scrum",
+            "Teamwork",
+            "Python"
+        ],
+        "summary": "A dedicated Product Designer with 10 years of experience. Proficient in Agile, Leadership, Scrum.",
+        "label": 0
+    },
+    {
+        "id": 158,
+        "name": "Candidate 158",
+        "role": "Frontend Developer",
+        "experience_years": 1,
+        "skills": [
+            "Scrum",
+            "Agile",
+            "Leadership",
+            "Teamwork",
+            "Management",
+            "PyTorch",
+            "Docker"
+        ],
+        "summary": "A dedicated Frontend Developer with 5 years of experience. Proficient in Scrum, Agile, Leadership.",
+        "label": 0
+    },
+    {
+        "id": 159,
+        "name": "Candidate 159",
+        "role": "Backend Developer",
+        "experience_years": 14,
+        "skills": [
+            "Python",
+            "TensorFlow",
+            "SQL",
+            "BERT",
+            "SBERT",
+            "Kubernetes",
+            "Leadership",
+            "Teamwork"
+        ],
+        "summary": "A dedicated Backend Developer with 15 years of experience. Proficient in Python, TensorFlow, SQL.",
+        "label": 1
+    },
+    {
+        "id": 160,
+        "name": "Candidate 160",
+        "role": "HR Specialist",
+        "experience_years": 1,
+        "skills": [
+            "Teamwork",
+            "Communication",
+            "Management",
+            "Agile",
+            "NLP"
+        ],
+        "summary": "A dedicated HR Specialist with 10 years of experience. Proficient in Teamwork, Communication, Management.",
+        "label": 0
+    },
+    {
+        "id": 161,
+        "name": "Candidate 161",
+        "role": "Sales Executive",
+        "experience_years": 1,
+        "skills": [
+            "Management",
+            "Leadership",
+            "Teamwork",
+            "Communication",
+            "Scrum",
+            "NLP",
+            "Docker"
+        ],
+        "summary": "A dedicated Sales Executive with 5 years of experience. Proficient in Management, Leadership, Teamwork.",
+        "label": 0
+    },
+    {
+        "id": 162,
+        "name": "Candidate 162",
+        "role": "HR Specialist",
+        "experience_years": 11,
+        "skills": [
+            "Scrum",
+            "Teamwork",
+            "Agile",
+            "Leadership"
+        ],
+        "summary": "A dedicated HR Specialist with 12 years of experience. Proficient in Scrum, Teamwork, Agile.",
+        "label": 0
+    },
+    {
+        "id": 163,
+        "name": "Candidate 163",
+        "role": "HR Specialist",
+        "experience_years": 4,
+        "skills": [
+            "Agile",
+            "Teamwork",
+            "Leadership",
+            "Management",
+            "Scrum",
+            "Communication"
+        ],
+        "summary": "A dedicated HR Specialist with 2 years of experience. Proficient in Agile, Teamwork, Leadership.",
+        "label": 0
+    },
+    {
+        "id": 164,
+        "name": "Candidate 164",
+        "role": "HR Specialist",
+        "experience_years": 14,
+        "skills": [
+            "Scrum",
+            "Teamwork",
+            "Leadership",
+            "Management",
+            "Agile",
+            "Communication",
+            "API",
+            "Machine Learning"
+        ],
+        "summary": "A dedicated HR Specialist with 14 years of experience. Proficient in Scrum, Teamwork, Leadership.",
+        "label": 0
+    },
+    {
+        "id": 165,
+        "name": "Candidate 165",
+        "role": "Product Designer",
+        "experience_years": 9,
+        "skills": [
+            "Scrum",
+            "Leadership",
+            "Communication",
+            "Management",
+            "Agile",
+            "Teamwork",
+            "API",
+            "PyTorch"
+        ],
+        "summary": "A dedicated Product Designer with 4 years of experience. Proficient in Scrum, Leadership, Communication.",
+        "label": 0
+    },
+    {
+        "id": 166,
+        "name": "Candidate 166",
+        "role": "HR Specialist",
+        "experience_years": 15,
+        "skills": [
+            "Management",
+            "Scrum",
+            "Teamwork",
+            "Agile",
+            "Leadership",
+            "Kubernetes",
+            "NLP"
+        ],
+        "summary": "A dedicated HR Specialist with 3 years of experience. Proficient in Management, Scrum, Teamwork.",
+        "label": 0
+    },
+    {
+        "id": 167,
+        "name": "Candidate 167",
+        "role": "DevOps Engineer",
+        "experience_years": 1,
+        "skills": [
+            "Docker",
+            "BERT",
+            "SBERT",
+            "Python",
+            "TensorFlow",
+            "Machine Learning",
+            "PyTorch",
+            "Teamwork"
+        ],
+        "summary": "A dedicated DevOps Engineer with 3 years of experience. Proficient in Docker, BERT, SBERT.",
+        "label": 0
+    },
+    {
+        "id": 168,
+        "name": "Candidate 168",
+        "role": "Frontend Developer",
+        "experience_years": 2,
+        "skills": [
+            "Teamwork",
+            "Management",
+            "Leadership",
+            "Scrum",
+            "Agile"
+        ],
+        "summary": "A dedicated Frontend Developer with 7 years of experience. Proficient in Teamwork, Management, Leadership.",
+        "label": 0
+    },
+    {
+        "id": 169,
+        "name": "Candidate 169",
+        "role": "DevOps Engineer",
+        "experience_years": 2,
+        "skills": [
+            "PyTorch",
+            "BERT",
+            "TensorFlow",
+            "Python",
+            "Kubernetes",
+            "Docker",
+            "NLP",
+            "Machine Learning",
+            "Scrum",
+            "Management",
+            "Teamwork"
+        ],
+        "summary": "A dedicated DevOps Engineer with 7 years of experience. Proficient in PyTorch, BERT, TensorFlow.",
+        "label": 0
+    },
+    {
+        "id": 170,
+        "name": "Candidate 170",
+        "role": "Product Designer",
+        "experience_years": 5,
+        "skills": [
+            "Leadership",
+            "Management",
+            "Teamwork",
+            "Agile",
+            "Communication",
+            "Kubernetes",
+            "SBERT"
+        ],
+        "summary": "A dedicated Product Designer with 15 years of experience. Proficient in Leadership, Management, Teamwork.",
+        "label": 0
+    },
+    {
+        "id": 171,
+        "name": "Candidate 171",
+        "role": "DevOps Engineer",
+        "experience_years": 14,
+        "skills": [
+            "NLP",
+            "API",
+            "PyTorch",
+            "Kubernetes",
+            "Docker",
+            "TensorFlow",
+            "Machine Learning",
+            "BERT",
+            "Management"
+        ],
+        "summary": "A dedicated DevOps Engineer with 14 years of experience. Proficient in NLP, API, PyTorch.",
+        "label": 0
+    },
+    {
+        "id": 172,
+        "name": "Candidate 172",
+        "role": "Backend Developer",
+        "experience_years": 15,
+        "skills": [
+            "Docker",
+            "TensorFlow",
+            "Kubernetes",
+            "NLP",
+            "API",
+            "SQL",
+            "Scrum",
+            "Management"
+        ],
+        "summary": "A dedicated Backend Developer with 14 years of experience. Proficient in Docker, TensorFlow, Kubernetes.",
+        "label": 1
+    },
+    {
+        "id": 173,
+        "name": "Candidate 173",
+        "role": "HR Specialist",
+        "experience_years": 2,
+        "skills": [
+            "Scrum",
+            "Agile",
+            "Leadership",
+            "Communication",
+            "Teamwork",
+            "Management",
+            "SQL",
+            "PyTorch"
+        ],
+        "summary": "A dedicated HR Specialist with 14 years of experience. Proficient in Scrum, Agile, Leadership.",
+        "label": 0
+    },
+    {
+        "id": 174,
+        "name": "Candidate 174",
+        "role": "Frontend Developer",
+        "experience_years": 6,
+        "skills": [
+            "Teamwork",
+            "Leadership",
+            "Communication",
+            "Agile",
+            "API",
+            "BERT"
+        ],
+        "summary": "A dedicated Frontend Developer with 9 years of experience. Proficient in Teamwork, Leadership, Communication.",
+        "label": 0
+    },
+    {
+        "id": 175,
+        "name": "Candidate 175",
+        "role": "Frontend Developer",
+        "experience_years": 15,
+        "skills": [
+            "Communication",
+            "Scrum",
+            "Agile",
+            "Management",
+            "Leadership",
+            "Teamwork",
+            "SQL",
+            "Machine Learning"
+        ],
+        "summary": "A dedicated Frontend Developer with 4 years of experience. Proficient in Communication, Scrum, Agile.",
+        "label": 0
+    },
+    {
+        "id": 176,
+        "name": "Candidate 176",
+        "role": "Marketing Manager",
+        "experience_years": 15,
+        "skills": [
+            "Agile",
+            "Communication",
+            "Scrum",
+            "Leadership",
+            "Teamwork"
+        ],
+        "summary": "A dedicated Marketing Manager with 11 years of experience. Proficient in Agile, Communication, Scrum.",
+        "label": 0
+    },
+    {
+        "id": 177,
+        "name": "Candidate 177",
+        "role": "HR Specialist",
+        "experience_years": 13,
+        "skills": [
+            "Management",
+            "Leadership",
+            "Agile",
+            "Communication",
+            "Scrum",
+            "API",
+            "NLP"
+        ],
+        "summary": "A dedicated HR Specialist with 3 years of experience. Proficient in Management, Leadership, Agile.",
+        "label": 0
+    },
+    {
+        "id": 178,
+        "name": "Candidate 178",
+        "role": "Backend Developer",
+        "experience_years": 10,
+        "skills": [
+            "Docker",
+            "SQL",
+            "SBERT",
+            "Machine Learning",
+            "Kubernetes",
+            "Scrum",
+            "Communication",
+            "Teamwork"
+        ],
+        "summary": "A dedicated Backend Developer with 9 years of experience. Proficient in Docker, SQL, SBERT.",
+        "label": 1
+    },
+    {
+        "id": 179,
+        "name": "Candidate 179",
+        "role": "Backend Developer",
+        "experience_years": 14,
+        "skills": [
+            "TensorFlow",
+            "SBERT",
+            "PyTorch",
+            "NLP",
+            "Python",
+            "Management",
+            "Communication",
+            "Agile"
+        ],
+        "summary": "A dedicated Backend Developer with 15 years of experience. Proficient in TensorFlow, SBERT, PyTorch.",
+        "label": 1
+    },
+    {
+        "id": 180,
+        "name": "Candidate 180",
+        "role": "Frontend Developer",
+        "experience_years": 9,
+        "skills": [
+            "Agile",
+            "Communication",
+            "Teamwork",
+            "Management"
+        ],
+        "summary": "A dedicated Frontend Developer with 9 years of experience. Proficient in Agile, Communication, Teamwork.",
+        "label": 0
+    },
+    {
+        "id": 181,
+        "name": "Candidate 181",
+        "role": "Data Scientist",
+        "experience_years": 4,
+        "skills": [
+            "Kubernetes",
+            "Docker",
+            "BERT",
+            "TensorFlow",
+            "NLP",
+            "SQL",
+            "API",
+            "PyTorch",
+            "Leadership"
+        ],
+        "summary": "A dedicated Data Scientist with 4 years of experience. Proficient in Kubernetes, Docker, BERT.",
+        "label": 1
+    },
+    {
+        "id": 182,
+        "name": "Candidate 182",
+        "role": "DevOps Engineer",
+        "experience_years": 7,
+        "skills": [
+            "Python",
+            "SQL",
+            "Kubernetes",
+            "NLP",
+            "Teamwork",
+            "Leadership",
+            "Scrum"
+        ],
+        "summary": "A dedicated DevOps Engineer with 7 years of experience. Proficient in Python, SQL, Kubernetes.",
+        "label": 0
+    },
+    {
+        "id": 183,
+        "name": "Candidate 183",
+        "role": "Software Engineer",
+        "experience_years": 11,
+        "skills": [
+            "SQL",
+            "SBERT",
+            "Docker",
+            "Kubernetes",
+            "PyTorch",
+            "TensorFlow",
+            "NLP",
+            "Machine Learning",
+            "Management",
+            "Communication"
+        ],
+        "summary": "A dedicated Software Engineer with 10 years of experience. Proficient in SQL, SBERT, Docker.",
+        "label": 1
+    },
+    {
+        "id": 184,
+        "name": "Candidate 184",
+        "role": "Sales Executive",
+        "experience_years": 11,
+        "skills": [
+            "Leadership",
+            "Agile",
+            "Communication",
+            "Teamwork",
+            "BERT"
+        ],
+        "summary": "A dedicated Sales Executive with 13 years of experience. Proficient in Leadership, Agile, Communication.",
+        "label": 0
+    },
+    {
+        "id": 185,
+        "name": "Candidate 185",
+        "role": "Backend Developer",
+        "experience_years": 6,
+        "skills": [
+            "TensorFlow",
+            "Python",
+            "PyTorch",
+            "Machine Learning",
+            "Teamwork",
+            "Agile"
+        ],
+        "summary": "A dedicated Backend Developer with 6 years of experience. Proficient in TensorFlow, Python, PyTorch.",
+        "label": 1
+    },
+    {
+        "id": 186,
+        "name": "Candidate 186",
+        "role": "Data Scientist",
+        "experience_years": 1,
+        "skills": [
+            "Docker",
+            "BERT",
+            "SBERT",
+            "Python",
+            "Teamwork",
+            "Leadership",
+            "Communication"
+        ],
+        "summary": "A dedicated Data Scientist with 15 years of experience. Proficient in Docker, BERT, SBERT.",
+        "label": 1
+    },
+    {
+        "id": 187,
+        "name": "Candidate 187",
+        "role": "Product Designer",
+        "experience_years": 7,
+        "skills": [
+            "Communication",
+            "Teamwork",
+            "Leadership",
+            "Scrum",
+            "Agile"
+        ],
+        "summary": "A dedicated Product Designer with 7 years of experience. Proficient in Communication, Teamwork, Leadership.",
+        "label": 0
+    },
+    {
+        "id": 188,
+        "name": "Candidate 188",
+        "role": "Backend Developer",
+        "experience_years": 2,
+        "skills": [
+            "SBERT",
+            "BERT",
+            "API",
+            "PyTorch",
+            "Machine Learning",
+            "Python",
+            "Agile",
+            "Communication",
+            "Scrum"
+        ],
+        "summary": "A dedicated Backend Developer with 11 years of experience. Proficient in SBERT, BERT, API.",
+        "label": 1
+    },
+    {
+        "id": 189,
+        "name": "Candidate 189",
+        "role": "DevOps Engineer",
+        "experience_years": 11,
+        "skills": [
+            "BERT",
+            "TensorFlow",
+            "API",
+            "Docker",
+            "Kubernetes",
+            "Teamwork"
+        ],
+        "summary": "A dedicated DevOps Engineer with 7 years of experience. Proficient in BERT, TensorFlow, API.",
+        "label": 0
+    },
+    {
+        "id": 190,
+        "name": "Candidate 190",
+        "role": "Backend Developer",
+        "experience_years": 3,
+        "skills": [
+            "BERT",
+            "NLP",
+            "TensorFlow",
+            "Docker",
+            "Agile",
+            "Scrum",
+            "Teamwork"
+        ],
+        "summary": "A dedicated Backend Developer with 7 years of experience. Proficient in BERT, NLP, TensorFlow.",
+        "label": 1
+    },
+    {
+        "id": 191,
+        "name": "Candidate 191",
+        "role": "Marketing Manager",
+        "experience_years": 9,
+        "skills": [
+            "Teamwork",
+            "Leadership",
+            "Management",
+            "Agile",
+            "Communication",
+            "Scrum"
+        ],
+        "summary": "A dedicated Marketing Manager with 15 years of experience. Proficient in Teamwork, Leadership, Management.",
+        "label": 0
+    },
+    {
+        "id": 192,
+        "name": "Candidate 192",
+        "role": "Backend Developer",
+        "experience_years": 13,
+        "skills": [
+            "Python",
+            "NLP",
+            "Machine Learning",
+            "Kubernetes",
+            "BERT",
+            "Communication",
+            "Leadership",
+            "Agile"
+        ],
+        "summary": "A dedicated Backend Developer with 13 years of experience. Proficient in Python, NLP, Machine Learning.",
+        "label": 1
+    },
+    {
+        "id": 193,
+        "name": "Candidate 193",
+        "role": "Data Scientist",
+        "experience_years": 9,
+        "skills": [
+            "API",
+            "SBERT",
+            "PyTorch",
+            "Docker",
+            "BERT",
+            "Machine Learning",
+            "Kubernetes",
+            "NLP",
+            "Teamwork",
+            "Management"
+        ],
+        "summary": "A dedicated Data Scientist with 12 years of experience. Proficient in API, SBERT, PyTorch.",
+        "label": 1
+    },
+    {
+        "id": 194,
+        "name": "Candidate 194",
+        "role": "DevOps Engineer",
+        "experience_years": 15,
+        "skills": [
+            "PyTorch",
+            "API",
+            "SBERT",
+            "Python",
+            "Agile",
+            "Teamwork",
+            "Leadership"
+        ],
+        "summary": "A dedicated DevOps Engineer with 10 years of experience. Proficient in PyTorch, API, SBERT.",
+        "label": 0
+    },
+    {
+        "id": 195,
+        "name": "Candidate 195",
+        "role": "Marketing Manager",
+        "experience_years": 15,
+        "skills": [
+            "Management",
+            "Leadership",
+            "Teamwork",
+            "Communication",
+            "Python",
+            "BERT"
+        ],
+        "summary": "A dedicated Marketing Manager with 15 years of experience. Proficient in Management, Leadership, Teamwork.",
+        "label": 0
+    },
+    {
+        "id": 196,
+        "name": "Candidate 196",
+        "role": "Product Designer",
+        "experience_years": 13,
+        "skills": [
+            "Agile",
+            "Management",
+            "Scrum",
+            "Leadership",
+            "Teamwork",
+            "Kubernetes",
+            "TensorFlow"
+        ],
+        "summary": "A dedicated Product Designer with 1 years of experience. Proficient in Agile, Management, Scrum.",
+        "label": 0
+    },
+    {
+        "id": 197,
+        "name": "Candidate 197",
+        "role": "Product Designer",
+        "experience_years": 10,
+        "skills": [
+            "Teamwork",
+            "Communication",
+            "Scrum",
+            "Agile",
+            "Management",
+            "Leadership",
+            "TensorFlow"
+        ],
+        "summary": "A dedicated Product Designer with 13 years of experience. Proficient in Teamwork, Communication, Scrum.",
+        "label": 0
+    },
+    {
+        "id": 198,
+        "name": "Candidate 198",
+        "role": "Product Designer",
+        "experience_years": 8,
+        "skills": [
+            "Management",
+            "Leadership",
+            "Scrum",
+            "Agile"
+        ],
+        "summary": "A dedicated Product Designer with 10 years of experience. Proficient in Management, Leadership, Scrum.",
+        "label": 0
+    },
+    {
+        "id": 199,
+        "name": "Candidate 199",
+        "role": "Data Scientist",
+        "experience_years": 12,
+        "skills": [
+            "BERT",
+            "API",
+            "TensorFlow",
+            "SQL",
+            "NLP",
+            "Kubernetes",
+            "SBERT",
+            "Teamwork",
+            "Management",
+            "Scrum"
+        ],
+        "summary": "A dedicated Data Scientist with 12 years of experience. Proficient in BERT, API, TensorFlow.",
+        "label": 1
+    },
+    {
+        "id": 200,
+        "name": "Candidate 200",
+        "role": "Backend Developer",
+        "experience_years": 6,
+        "skills": [
+            "Kubernetes",
+            "SBERT",
+            "SQL",
+            "Python",
+            "API",
+            "NLP",
+            "Scrum",
+            "Agile"
+        ],
+        "summary": "A dedicated Backend Developer with 9 years of experience. Proficient in Kubernetes, SBERT, SQL.",
+        "label": 1
+    },
+    {
+        "id": 201,
+        "name": "Candidate 201",
+        "role": "Marketing Manager",
+        "experience_years": 4,
+        "skills": [
+            "Agile",
+            "Leadership",
+            "Teamwork",
+            "Communication",
+            "Scrum",
+            "Management"
+        ],
+        "summary": "A dedicated Marketing Manager with 8 years of experience. Proficient in Agile, Leadership, Teamwork.",
+        "label": 0
+    },
+    {
+        "id": 202,
+        "name": "Candidate 202",
+        "role": "Sales Executive",
+        "experience_years": 1,
+        "skills": [
+            "Leadership",
+            "Management",
+            "Scrum",
+            "Teamwork",
+            "TensorFlow"
+        ],
+        "summary": "A dedicated Sales Executive with 1 years of experience. Proficient in Leadership, Management, Scrum.",
+        "label": 0
+    },
+    {
+        "id": 203,
+        "name": "Candidate 203",
+        "role": "Project Manager",
+        "experience_years": 2,
+        "skills": [
+            "Leadership",
+            "Management",
+            "Agile",
+            "Scrum",
+            "Teamwork",
+            "Communication",
+            "SBERT"
+        ],
+        "summary": "A dedicated Project Manager with 10 years of experience. Proficient in Leadership, Management, Agile.",
+        "label": 0
+    },
+    {
+        "id": 204,
+        "name": "Candidate 204",
+        "role": "HR Specialist",
+        "experience_years": 1,
+        "skills": [
+            "Leadership",
+            "Scrum",
+            "Communication",
+            "Management",
+            "Teamwork",
+            "Agile",
+            "NLP",
+            "Machine Learning"
+        ],
+        "summary": "A dedicated HR Specialist with 15 years of experience. Proficient in Leadership, Scrum, Communication.",
+        "label": 0
+    },
+    {
+        "id": 205,
+        "name": "Candidate 205",
+        "role": "HR Specialist",
+        "experience_years": 11,
+        "skills": [
+            "Agile",
+            "Communication",
+            "Scrum",
+            "Teamwork",
+            "Leadership",
+            "Management",
+            "NLP",
+            "Kubernetes"
+        ],
+        "summary": "A dedicated HR Specialist with 6 years of experience. Proficient in Agile, Communication, Scrum.",
+        "label": 0
+    },
+    {
+        "id": 206,
+        "name": "Candidate 206",
+        "role": "Product Designer",
+        "experience_years": 14,
+        "skills": [
+            "Communication",
+            "Management",
+            "Teamwork",
+            "Scrum",
+            "Agile",
+            "Leadership"
+        ],
+        "summary": "A dedicated Product Designer with 6 years of experience. Proficient in Communication, Management, Teamwork.",
+        "label": 0
+    },
+    {
+        "id": 207,
+        "name": "Candidate 207",
+        "role": "Frontend Developer",
+        "experience_years": 14,
+        "skills": [
+            "Communication",
+            "Teamwork",
+            "Leadership",
+            "Agile",
+            "Management",
+            "Python"
+        ],
+        "summary": "A dedicated Frontend Developer with 14 years of experience. Proficient in Communication, Teamwork, Leadership.",
+        "label": 0
+    },
+    {
+        "id": 208,
+        "name": "Candidate 208",
+        "role": "Marketing Manager",
+        "experience_years": 10,
+        "skills": [
+            "Teamwork",
+            "Scrum",
+            "Agile",
+            "Communication",
+            "Leadership",
+            "Management"
+        ],
+        "summary": "A dedicated Marketing Manager with 4 years of experience. Proficient in Teamwork, Scrum, Agile.",
+        "label": 0
+    },
+    {
+        "id": 209,
+        "name": "Candidate 209",
+        "role": "Data Scientist",
+        "experience_years": 8,
+        "skills": [
+            "TensorFlow",
+            "SQL",
+            "Docker",
+            "NLP",
+            "SBERT",
+            "Machine Learning",
+            "Kubernetes",
+            "Leadership"
+        ],
+        "summary": "A dedicated Data Scientist with 15 years of experience. Proficient in TensorFlow, SQL, Docker.",
+        "label": 1
+    },
+    {
+        "id": 210,
+        "name": "Candidate 210",
+        "role": "Data Scientist",
+        "experience_years": 11,
+        "skills": [
+            "PyTorch",
+            "TensorFlow",
+            "BERT",
+            "Machine Learning",
+            "API",
+            "NLP",
+            "SBERT",
+            "Scrum",
+            "Agile",
+            "Communication"
+        ],
+        "summary": "A dedicated Data Scientist with 7 years of experience. Proficient in PyTorch, TensorFlow, BERT.",
+        "label": 1
+    }
+]

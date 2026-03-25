@@ -1,0 +1,8 @@
+John Doe
+Software Engineer
+Experience:
+- 3 years of Python development.
+- Implemented NLP models using BERT for sentiment analysis.
+- Experienced with PyTorch and Transformers library.
+- Developed REST APIs and automated data pipelines.
+Skills: Python, SBERT, NLP, PyTorch, SQL.

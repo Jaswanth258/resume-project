@@ -1,0 +1,8 @@
+Jane Smith
+Project Manager
+Experience:
+- 5 years in IT project management.
+- Coordinated cross-functional teams and managed budgets.
+- Skilled in Agile, Scrum, and JIRA.
+- Excellent communication and leadership skills.
+Skills: Project Management, Agile, Leadership.

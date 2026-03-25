@@ -1,0 +1,7 @@
+Software Engineer Position
+Requirements:
+- Strong experience with Python and NLP.
+- Knowledge of BERT or SBERT embeddings.
+- Experience with machine learning frameworks like PyTorch or TensorFlow.
+- Backend development experience and API design.
+- Ability to work with large datasets and automate processes.

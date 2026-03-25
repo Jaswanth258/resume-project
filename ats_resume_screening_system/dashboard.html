@@ -1,0 +1,360 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ATS Intelligence Dashboard</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #6366f1;
+            --secondary: #a855f7;
+            --bg: #0f172a;
+            --card-bg: rgba(30, 41, 59, 0.7);
+            --text: #f8fafc;
+            --text-muted: #94a3b8;
+            --accent: #22d3ee;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Outfit', sans-serif;
+        }
+
+        body {
+            background-color: var(--bg);
+            color: var(--text);
+            padding: 2rem;
+            background-image: radial-gradient(circle at 0% 0%, rgba(99, 102, 241, 0.15) 0, transparent 50%),
+                              radial-gradient(circle at 100% 100%, rgba(168, 85, 247, 0.15) 0, transparent 50%);
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+
+        h1 {
+            font-size: 3rem;
+            font-weight: 800;
+            background: linear-gradient(to right, var(--primary), var(--accent));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin-bottom: 0.5rem;
+        }
+
+        .section-title {
+            font-size: 1.5rem;
+            font-weight: 600;
+            margin: 2rem 0 1rem;
+            color: var(--accent);
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .section-title::after {
+            content: '';
+            flex: 1;
+            height: 1px;
+            background: rgba(255,255,255,0.1);
+        }
+
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 1.5rem;
+            margin-bottom: 2rem;
+        }
+
+        .stat-card {
+            background: var(--card-bg);
+            padding: 1.5rem;
+            border-radius: 1rem;
+            border: 1px solid rgba(255,255,255,0.1);
+            backdrop-filter: blur(10px);
+            text-align: center;
+            transition: transform 0.3s ease;
+        }
+
+        .stat-card:hover {
+            transform: translateY(-5px);
+            border-color: var(--primary);
+        }
+
+        .stat-value {
+            font-size: 2.5rem;
+            font-weight: 800;
+            color: var(--accent);
+            display: block;
+        }
+
+        .stat-label {
+            color: var(--text-muted);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            font-size: 0.8rem;
+        }
+
+        .eval-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 1.5rem;
+            margin-bottom: 3rem;
+        }
+
+        .eval-card {
+            background: rgba(30, 41, 59, 0.4);
+            padding: 1.5rem;
+            border-radius: 1rem;
+            border: 1px solid rgba(255,255,255,0.05);
+        }
+
+        .metric-row {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 1rem;
+        }
+
+        .metric-name { color: var(--text-muted); font-size: 0.9rem; }
+        .metric-val { font-weight: 600; color: var(--primary); }
+
+        .progress-bar-bg {
+            width: 100%;
+            height: 8px;
+            background: rgba(255,255,255,0.05);
+            border-radius: 4px;
+            margin-top: 0.5rem;
+        }
+
+        .progress-bar-fill {
+            height: 100%;
+            background: linear-gradient(to right, var(--primary), var(--accent));
+            border-radius: 4px;
+            transition: width 1s ease-out;
+        }
+
+        .search-container {
+            margin-bottom: 1.5rem;
+            position: relative;
+        }
+
+        #searchInput {
+            width: 100%;
+            padding: 1rem 1.5rem;
+            border-radius: 0.75rem;
+            background: var(--card-bg);
+            border: 1px solid rgba(255,255,255,0.1);
+            color: white;
+            font-size: 1rem;
+            outline: none;
+        }
+
+        #searchInput:focus {
+            border-color: var(--primary);
+            box-shadow: 0 0 0 2px rgba(99, 102, 241, 0.2);
+        }
+
+        .table-container {
+            background: var(--card-bg);
+            border-radius: 1rem;
+            border: 1px solid rgba(255,255,255,0.1);
+            overflow: hidden;
+            backdrop-filter: blur(10px);
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        th {
+            text-align: left;
+            padding: 1.25rem;
+            background: rgba(255,255,255,0.05);
+            color: var(--text-muted);
+            font-weight: 600;
+            text-transform: uppercase;
+            font-size: 0.8rem;
+            letter-spacing: 1px;
+        }
+
+        td {
+            padding: 1.25rem;
+            border-bottom: 1px solid rgba(255,255,255,0.05);
+        }
+
+        tr:hover td {
+            background: rgba(255,255,255,0.02);
+        }
+
+        .score-pill {
+            padding: 0.5rem 1rem;
+            border-radius: 2rem;
+            font-weight: 600;
+            font-size: 0.9rem;
+        }
+
+        .score-high { background: rgba(34, 197, 94, 0.2); color: #4ade80; border: 1px solid rgba(74, 222, 128, 0.3); }
+        .score-mid { background: rgba(234, 179, 8, 0.2); color: #facc15; border: 1px solid rgba(250, 204, 21, 0.3); }
+        .score-low { background: rgba(239, 68, 68, 0.2); color: #f87171; border: 1px solid rgba(248, 113, 113, 0.3); }
+
+        .skills-tag {
+            display: inline-block;
+            padding: 0.2rem 0.6rem;
+            background: rgba(99, 102, 241, 0.1);
+            border: 1px solid rgba(99, 102, 241, 0.2);
+            border-radius: 0.4rem;
+            margin-right: 0.4rem;
+            font-size: 0.75rem;
+            color: var(--primary);
+        }
+
+        .verdict-tag {
+            font-weight: 600;
+            font-size: 0.85rem;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        tbody tr {
+            animation: fadeIn 0.5s ease forwards;
+            opacity: 0;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>ATS Visual Intelligence</h1>
+            <p style="color: var(--text-muted)">Semantic Resume Ranking & Explainable AI Insights</p>
+        </header>
+
+        <div class="section-title">Global Overview</div>
+        <div class="stats-grid">
+            <div class="stat-card">
+                <span class="stat-value">210</span>
+                <span class="stat-label">Total Resumes</span>
+            </div>
+            <div class="stat-card">
+                <span class="stat-value">55.99%</span>
+                <span class="stat-label">Average Fit</span>
+            </div>
+            <div class="stat-card">
+                <span class="stat-value">80.61%</span>
+                <span class="stat-label">Top Recommendation</span>
+            </div>
+            <div class="stat-card">
+                <span class="stat-value">SBERT</span>
+                <span class="stat-label">Architecture</span>
+            </div>
+        </div>
+
+        <div class="section-title">Model Evaluation (80/20 Test Split)</div>
+        <div class="eval-grid" id="evalGrid">
+            <!-- Metrics injected by JS -->
+        </div>
+
+        <div class="section-title">Candidate Rankings</div>
+        <div class="search-container">
+            <input type="text" id="searchInput" placeholder="Search candidates, roles or skills..." onkeyup="filterTable()">
+        </div>
+
+        <div class="table-container">
+            <table id="rankingsTable">
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Role</th>
+                        <th>Score</th>
+                        <th>Verdict</th>
+                        <th>Matched Skills</th>
+                    </tr>
+                </thead>
+                <tbody id="tableBody">
+                    <!-- Data injected here -->
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <script>
+        const data = [{"Candidate ID":1,"Role":"Software Engineer","Similarity Score":80.61,"Matched Skills":"python, pytorch, nlp, api, bert","AI Verdict":"High Match","Label":1,"Predicted Label":1},{"Candidate ID":126,"Role":"Software Engineer","Similarity Score":80.38,"Matched Skills":"tensorflow, sbert, bert, nlp","AI Verdict":"High Match","Label":1,"Predicted Label":1},{"Candidate ID":73,"Role":"Software Engineer","Similarity Score":79.94,"Matched Skills":"python, tensorflow, sbert, bert","AI Verdict":"High Match","Label":1,"Predicted Label":1},{"Candidate ID":57,"Role":"Software Engineer","Similarity Score":79.63,"Matched Skills":"python, pytorch, nlp, tensorflow, sbert","AI Verdict":"High Match","Label":1,"Predicted Label":1},{"Candidate ID":8,"Role":"Software Engineer","Similarity Score":79.06,"Matched Skills":"python, pytorch, tensorflow, api, bert","AI Verdict":"High Match","Label":1,"Predicted Label":1},{"Candidate ID":117,"Role":"Software Engineer","Similarity Score":77.92,"Matched Skills":"sbert, api, bert, nlp","AI Verdict":"High Match","Label":1,"Predicted Label":1},{"Candidate ID":115,"Role":"Software Engineer","Similarity Score":77.03,"Matched Skills":"sbert, tensorflow, api, bert","AI Verdict":"High Match","Label":1,"Predicted Label":1},{"Candidate ID":144,"Role":"Software Engineer","Similarity Score":76.58,"Matched Skills":"python, nlp, tensorflow, api, sbert","AI Verdict":"High Match","Label":1,"Predicted Label":1},{"Candidate ID":192,"Role":"Backend Developer","Similarity Score":76.35,"Matched Skills":"python, bert, nlp","AI Verdict":"Partial Match","Label":1,"Predicted Label":1},{"Candidate ID":40,"Role":"Software Engineer","Similarity Score":76.14,"Matched Skills":"python, api, bert","AI Verdict":"Partial Match","Label":1,"Predicted Label":1},{"Candidate ID":199,"Role":"Data Scientist","Similarity Score":75.93,"Matched Skills":"nlp, tensorflow, api, sbert, bert","AI Verdict":"High Match","Label":1,"Predicted Label":1},{"Candidate ID":90,"Role":"Software Engineer","Similarity Score":75.57,"Matched Skills":"python, tensorflow, sbert, api","AI Verdict":"High Match","Label":1,"Predicted Label":1},{"Candidate ID":111,"Role":"Backend Developer","Similarity Score":75.56,"Matched Skills":"python, pytorch, tensorflow, api, bert","AI Verdict":"High Match","Label":1,"Predicted Label":1},{"Candidate ID":190,"Role":"Backend Developer","Similarity Score":75.48,"Matched Skills":"tensorflow, bert, nlp","AI Verdict":"Partial Match","Label":1,"Predicted Label":1},{"Candidate ID":159,"Role":"Backend Developer","Similarity Score":75.47,"Matched Skills":"python, tensorflow, sbert, bert","AI Verdict":"High Match","Label":1,"Predicted Label":1},{"Candidate ID":3,"Role":"Software Engineer","Similarity Score":75.45,"Matched Skills":"bert, nlp","AI Verdict":"Partial Match","Label":1,"Predicted Label":1},{"Candidate ID":135,"Role":"DevOps Engineer","Similarity Score":75.21,"Matched Skills":"sbert, tensorflow, api, bert","AI Verdict":"High Match","Label":0,"Predicted Label":1},{"Candidate ID":210,"Role":"Data Scientist","Similarity Score":74.6,"Matched Skills":"pytorch, nlp, tensorflow, api, sbert, bert","AI Verdict":"High Match","Label":1,"Predicted Label":1},{"Candidate ID":188,"Role":"Backend Developer","Similarity Score":74.2,"Matched Skills":"python, pytorch, api, sbert, bert","AI Verdict":"High Match","Label":1,"Predicted Label":1},{"Candidate ID":49,"Role":"Data Scientist","Similarity Score":74.16,"Matched Skills":"python, tensorflow, api, sbert, bert","AI Verdict":"High Match","Label":1,"Predicted Label":1},{"Candidate ID":107,"Role":"Backend Developer","Similarity Score":73.83,"Matched Skills":"nlp, tensorflow, api, sbert, bert","AI Verdict":"High Match","Label":1,"Predicted Label":1},{"Candidate ID":14,"Role":"DevOps Engineer","Similarity Score":73.55,"Matched Skills":"python, nlp, tensorflow, sbert, bert","AI Verdict":"High Match","Label":0,"Predicted Label":1},{"Candidate ID":136,"Role":"Data Scientist","Similarity Score":73.45,"Matched Skills":"sbert, pytorch, tensorflow, bert","AI Verdict":"High Match","Label":1,"Predicted Label":1},{"Candidate ID":179,"Role":"Backend Developer","Similarity Score":73.26,"Matched Skills":"python, pytorch, nlp, tensorflow, sbert","AI Verdict":"High Match","Label":1,"Predicted Label":1},{"Candidate ID":56,"Role":"Data Scientist","Similarity Score":73.2,"Matched Skills":"python, pytorch, nlp, tensorflow, bert","AI Verdict":"High Match","Label":1,"Predicted Label":1},{"Candidate ID":71,"Role":"Backend Developer","Similarity Score":73.07,"Matched Skills":"pytorch, tensorflow, api, bert","AI Verdict":"High Match","Label":1,"Predicted Label":1},{"Candidate ID":55,"Role":"Data Scientist","Similarity Score":72.51,"Matched Skills":"python, nlp, tensorflow, api, bert","AI Verdict":"High Match","Label":1,"Predicted Label":1},{"Candidate ID":95,"Role":"Software Engineer","Similarity Score":72.49,"Matched Skills":"bert, nlp","AI Verdict":"Partial Match","Label":1,"Predicted Label":1},{"Candidate ID":183,"Role":"Software Engineer","Similarity Score":72.39,"Matched Skills":"sbert, pytorch, tensorflow, nlp","AI Verdict":"High Match","Label":1,"Predicted Label":1},{"Candidate ID":29,"Role":"Software Engineer","Similarity Score":72.36,"Matched Skills":"python, tensorflow, api","AI Verdict":"Partial Match","Label":1,"Predicted Label":1},{"Candidate ID":120,"Role":"DevOps Engineer","Similarity Score":72.32,"Matched Skills":"python, nlp, tensorflow, sbert, bert","AI Verdict":"High Match","Label":0,"Predicted Label":1},{"Candidate ID":43,"Role":"Backend Developer","Similarity Score":72.25,"Matched Skills":"python, pytorch, tensorflow, sbert, bert","AI Verdict":"High Match","Label":1,"Predicted Label":1},{"Candidate ID":139,"Role":"Backend Developer","Similarity Score":72.23,"Matched Skills":"python, pytorch, nlp, tensorflow, api, sbert","AI Verdict":"High Match","Label":1,"Predicted Label":1},{"Candidate ID":6,"Role":"Software Engineer","Similarity Score":72.23,"Matched Skills":"sbert, api","AI Verdict":"Partial Match","Label":1,"Predicted Label":1},{"Candidate ID":189,"Role":"DevOps Engineer","Similarity Score":72.22,"Matched Skills":"tensorflow, api, bert","AI Verdict":"Partial Match","Label":0,"Predicted Label":1},{"Candidate ID":167,"Role":"DevOps Engineer","Similarity Score":71.77,"Matched Skills":"python, pytorch, tensorflow, sbert, bert","AI Verdict":"High Match","Label":0,"Predicted Label":1},{"Candidate ID":24,"Role":"DevOps Engineer","Similarity Score":71.52,"Matched Skills":"pytorch, nlp, tensorflow, sbert, bert","AI Verdict":"High Match","Label":0,"Predicted Label":1},{"Candidate ID":151,"Role":"DevOps Engineer","Similarity Score":71.02,"Matched Skills":"pytorch, nlp, tensorflow, sbert, bert","AI Verdict":"High Match","Label":0,"Predicted Label":1},{"Candidate ID":132,"Role":"Backend Developer","Similarity Score":70.92,"Matched Skills":"python, pytorch, sbert, api","AI Verdict":"High Match","Label":1,"Predicted Label":1},{"Candidate ID":169,"Role":"DevOps Engineer","Similarity Score":70.84,"Matched Skills":"python, pytorch, nlp, tensorflow, bert","AI Verdict":"High Match","Label":0,"Predicted Label":1},{"Candidate ID":91,"Role":"Backend Developer","Similarity Score":70.8,"Matched Skills":"sbert, bert, nlp","AI Verdict":"Partial Match","Label":1,"Predicted Label":1},{"Candidate ID":171,"Role":"DevOps Engineer","Similarity Score":70.65,"Matched Skills":"pytorch, nlp, tensorflow, api, bert","AI Verdict":"High Match","Label":0,"Predicted Label":1},{"Candidate ID":27,"Role":"Software Engineer","Similarity Score":70.59,"Matched Skills":"python, pytorch, sbert, tensorflow","AI Verdict":"High Match","Label":1,"Predicted Label":1},{"Candidate ID":154,"Role":"DevOps Engineer","Similarity Score":70.51,"Matched Skills":"python, pytorch, bert","AI Verdict":"Partial Match","Label":0,"Predicted Label":1},{"Candidate ID":15,"Role":"DevOps Engineer","Similarity Score":70.49,"Matched Skills":"sbert, bert","AI Verdict":"Partial Match","Label":0,"Predicted Label":1},{"Candidate ID":21,"Role":"DevOps Engineer","Similarity Score":70.22,"Matched Skills":"tensorflow, sbert, bert, nlp","AI Verdict":"High Match","Label":0,"Predicted Label":1},{"Candidate ID":185,"Role":"Backend Developer","Similarity Score":70.14,"Matched Skills":"python, pytorch, tensorflow","AI Verdict":"Partial Match","Label":1,"Predicted Label":1},{"Candidate ID":28,"Role":"Data Scientist","Similarity Score":69.73,"Matched Skills":"python, nlp, api, sbert, bert","AI Verdict":"High Match","Label":1,"Predicted Label":1},{"Candidate ID":82,"Role":"Software Engineer","Similarity Score":69.6,"Matched Skills":"python, pytorch, sbert","AI Verdict":"Partial Match","Label":1,"Predicted Label":1},{"Candidate ID":84,"Role":"Data Scientist","Similarity Score":69.49,"Matched Skills":"tensorflow, sbert, bert, nlp","AI Verdict":"High Match","Label":1,"Predicted Label":1},{"Candidate ID":102,"Role":"Backend Developer","Similarity Score":69.46,"Matched Skills":"python, pytorch, nlp, sbert, bert","AI Verdict":"High Match","Label":1,"Predicted Label":1},{"Candidate ID":69,"Role":"DevOps Engineer","Similarity Score":69.03,"Matched Skills":"python, api, bert","AI Verdict":"Partial Match","Label":0,"Predicted Label":1},{"Candidate ID":59,"Role":"Data Scientist","Similarity Score":68.9,"Matched Skills":"python, pytorch, api, sbert, bert","AI Verdict":"High Match","Label":1,"Predicted Label":1},{"Candidate ID":33,"Role":"Software Engineer","Similarity Score":68.8,"Matched Skills":"tensorflow","AI Verdict":"Partial Match","Label":1,"Predicted Label":1},{"Candidate ID":104,"Role":"Backend Developer","Similarity Score":68.79,"Matched Skills":"sbert, pytorch, api","AI Verdict":"Partial Match","Label":1,"Predicted Label":1},{"Candidate ID":119,"Role":"DevOps Engineer","Similarity Score":68.77,"Matched Skills":"python, api, bert, nlp","AI Verdict":"High Match","Label":0,"Predicted Label":1},{"Candidate ID":25,"Role":"DevOps Engineer","Similarity Score":68.43,"Matched Skills":"pytorch, sbert, bert, nlp","AI Verdict":"High Match","Label":0,"Predicted Label":1},{"Candidate ID":41,"Role":"Backend Developer","Similarity Score":68.38,"Matched Skills":"pytorch, nlp, tensorflow, api, sbert","AI Verdict":"High Match","Label":1,"Predicted Label":1},{"Candidate ID":17,"Role":"Software Engineer","Similarity Score":68.04,"Matched Skills":"python, tensorflow, sbert, api","AI Verdict":"High Match","Label":1,"Predicted Label":1},{"Candidate ID":37,"Role":"DevOps Engineer","Similarity Score":68.04,"Matched Skills":"sbert, pytorch, tensorflow","AI Verdict":"Partial Match","Label":0,"Predicted Label":1},{"Candidate ID":193,"Role":"Data Scientist","Similarity Score":67.73,"Matched Skills":"pytorch, nlp, api, sbert, bert","AI Verdict":"High Match","Label":1,"Predicted Label":1},{"Candidate ID":146,"Role":"Software Engineer","Similarity Score":67.25,"Matched Skills":"python, tensorflow, api","AI Verdict":"Partial Match","Label":1,"Predicted Label":1},{"Candidate ID":5,"Role":"Software Engineer","Similarity Score":67.14,"Matched Skills":"python, tensorflow, sbert","AI Verdict":"Partial Match","Label":1,"Predicted Label":1},{"Candidate ID":75,"Role":"DevOps Engineer","Similarity Score":67.09,"Matched Skills":"python, pytorch, nlp, tensorflow, sbert, bert","AI Verdict":"High Match","Label":0,"Predicted Label":1},{"Candidate ID":44,"Role":"Data Scientist","Similarity Score":66.95,"Matched Skills":"python, pytorch, api, nlp","AI Verdict":"High Match","Label":1,"Predicted Label":1},{"Candidate ID":123,"Role":"Data Scientist","Similarity Score":66.36,"Matched Skills":"sbert, api, bert, nlp","AI Verdict":"High Match","Label":1,"Predicted Label":1},{"Candidate ID":181,"Role":"Data Scientist","Similarity Score":66.28,"Matched Skills":"pytorch, nlp, tensorflow, api, bert","AI Verdict":"High Match","Label":1,"Predicted Label":1},{"Candidate ID":194,"Role":"DevOps Engineer","Similarity Score":65.18,"Matched Skills":"python, pytorch, sbert, api","AI Verdict":"High Match","Label":0,"Predicted Label":1},{"Candidate ID":172,"Role":"Backend Developer","Similarity Score":65.15,"Matched Skills":"tensorflow, api, nlp","AI Verdict":"Partial Match","Label":1,"Predicted Label":1},{"Candidate ID":67,"Role":"DevOps Engineer","Similarity Score":65.08,"Matched Skills":"python, pytorch, nlp, tensorflow, bert","AI Verdict":"High Match","Label":0,"Predicted Label":1},{"Candidate ID":174,"Role":"Frontend Developer","Similarity Score":64.59,"Matched Skills":"api, bert","AI Verdict":"Partial Match","Label":0,"Predicted Label":1},{"Candidate ID":2,"Role":"DevOps Engineer","Similarity Score":64.51,"Matched Skills":"python, sbert, api, nlp","AI Verdict":"High Match","Label":0,"Predicted Label":1},{"Candidate ID":89,"Role":"Data Scientist","Similarity Score":64.33,"Matched Skills":"sbert, pytorch, tensorflow, api","AI Verdict":"High Match","Label":1,"Predicted Label":1},{"Candidate ID":45,"Role":"DevOps Engineer","Similarity Score":64.12,"Matched Skills":"pytorch, api, nlp","AI Verdict":"Partial Match","Label":0,"Predicted Label":1},{"Candidate ID":200,"Role":"Backend Developer","Similarity Score":63.4,"Matched Skills":"python, sbert, api, nlp","AI Verdict":"High Match","Label":1,"Predicted Label":1},{"Candidate ID":186,"Role":"Data Scientist","Similarity Score":63.29,"Matched Skills":"python, sbert, bert","AI Verdict":"Partial Match","Label":1,"Predicted Label":1},{"Candidate ID":152,"Role":"Frontend Developer","Similarity Score":62.97,"Matched Skills":"bert","AI Verdict":"Partial Match","Label":0,"Predicted Label":1},{"Candidate ID":47,"Role":"Data Scientist","Similarity Score":62.97,"Matched Skills":"python, sbert, api","AI Verdict":"Partial Match","Label":1,"Predicted Label":1},{"Candidate ID":209,"Role":"Data Scientist","Similarity Score":62.16,"Matched Skills":"tensorflow, sbert, nlp","AI Verdict":"Partial Match","Label":1,"Predicted Label":1},{"Candidate ID":145,"Role":"Backend Developer","Similarity Score":61.46,"Matched Skills":"python, pytorch, api","AI Verdict":"Partial Match","Label":1,"Predicted Label":1},{"Candidate ID":101,"Role":"Frontend Developer","Similarity Score":61.04,"Matched Skills":"bert","AI Verdict":"Partial Match","Label":0,"Predicted Label":1},{"Candidate ID":92,"Role":"Frontend Developer","Similarity Score":60.54,"Matched Skills":"bert","AI Verdict":"Partial Match","Label":0,"Predicted Label":1},{"Candidate ID":153,"Role":"Project Manager","Similarity Score":60.06,"Matched Skills":"sbert, bert","AI Verdict":"Partial Match","Label":0,"Predicted Label":1},{"Candidate ID":50,"Role":"Data Scientist","Similarity Score":60.05,"Matched Skills":"python, sbert","AI Verdict":"Partial Match","Label":1,"Predicted Label":1},{"Candidate ID":63,"Role":"Data Scientist","Similarity Score":59.9,"Matched Skills":"python, sbert, nlp","AI Verdict":"Partial Match","Label":1,"Predicted Label":0},{"Candidate ID":182,"Role":"DevOps Engineer","Similarity Score":59.89,"Matched Skills":"python, nlp","AI Verdict":"Partial Match","Label":0,"Predicted Label":0},{"Candidate ID":178,"Role":"Backend Developer","Similarity Score":59.72,"Matched Skills":"sbert","AI Verdict":"Partial Match","Label":1,"Predicted Label":0},{"Candidate ID":78,"Role":"Frontend Developer","Similarity Score":59.46,"Matched Skills":"python","AI Verdict":"Partial Match","Label":0,"Predicted Label":0},{"Candidate ID":66,"Role":"Product Designer","Similarity Score":59.28,"Matched Skills":"tensorflow","AI Verdict":"Partial Match","Label":0,"Predicted Label":0},{"Candidate ID":207,"Role":"Frontend Developer","Similarity Score":58.76,"Matched Skills":"python","AI Verdict":"Partial Match","Label":0,"Predicted Label":0},{"Candidate ID":86,"Role":"Project Manager","Similarity Score":58.31,"Matched Skills":"tensorflow","AI Verdict":"Partial Match","Label":0,"Predicted Label":0},{"Candidate ID":196,"Role":"Product Designer","Similarity Score":58.1,"Matched Skills":"tensorflow","AI Verdict":"Partial Match","Label":0,"Predicted Label":0},{"Candidate ID":96,"Role":"Product Designer","Similarity Score":57.8,"Matched Skills":"tensorflow","AI Verdict":"Partial Match","Label":0,"Predicted Label":0},{"Candidate ID":150,"Role":"Frontend Developer","Similarity Score":57.79,"Matched Skills":"python","AI Verdict":"Partial Match","Label":0,"Predicted Label":0},{"Candidate ID":129,"Role":"Project Manager","Similarity Score":57.21,"Matched Skills":"pytorch, bert","AI Verdict":"Partial Match","Label":0,"Predicted Label":0},{"Candidate ID":127,"Role":"Backend Developer","Similarity Score":57.04,"Matched Skills":"python, api","AI Verdict":"Partial Match","Label":1,"Predicted Label":0},{"Candidate ID":98,"Role":"Frontend Developer","Similarity Score":56.95,"Matched Skills":"pytorch","AI Verdict":"Partial Match","Label":0,"Predicted Label":0},{"Candidate ID":197,"Role":"Product Designer","Similarity Score":56.92,"Matched Skills":"tensorflow","AI Verdict":"Partial Match","Label":0,"Predicted Label":0},{"Candidate ID":106,"Role":"Backend Developer","Similarity Score":56.86,"Matched Skills":"api","AI Verdict":"Partial Match","Label":1,"Predicted Label":0},{"Candidate ID":19,"Role":"HR Specialist","Similarity Score":56.67,"Matched Skills":"python","AI Verdict":"Partial Match","Label":0,"Predicted Label":0},{"Candidate ID":165,"Role":"Product Designer","Similarity Score":55.47,"Matched Skills":"pytorch, api","AI Verdict":"Partial Match","Label":0,"Predicted Label":0},{"Candidate ID":46,"Role":"Project Manager","Similarity Score":55.19,"Matched Skills":"python, nlp","AI Verdict":"Partial Match","Label":0,"Predicted Label":0},{"Candidate ID":175,"Role":"Frontend Developer","Similarity Score":55.18,"Matched Skills":null,"AI Verdict":"Low Match","Label":0,"Predicted Label":0},{"Candidate ID":20,"Role":"Project Manager","Similarity Score":54.9,"Matched Skills":"tensorflow","AI Verdict":"Partial Match","Label":0,"Predicted Label":0},{"Candidate ID":157,"Role":"Product Designer","Similarity Score":54.6,"Matched Skills":"python","AI Verdict":"Partial Match","Label":0,"Predicted Label":0},{"Candidate ID":32,"Role":"Frontend Developer","Similarity Score":54.53,"Matched Skills":"pytorch","AI Verdict":"Partial Match","Label":0,"Predicted Label":0},{"Candidate ID":124,"Role":"HR Specialist","Similarity Score":54.06,"Matched Skills":"tensorflow, sbert","AI Verdict":"Partial Match","Label":0,"Predicted Label":0},{"Candidate ID":158,"Role":"Frontend Developer","Similarity Score":53.99,"Matched Skills":"pytorch","AI Verdict":"Partial Match","Label":0,"Predicted Label":0},{"Candidate ID":11,"Role":"Frontend Developer","Similarity Score":52.66,"Matched Skills":"api","AI Verdict":"Partial Match","Label":0,"Predicted Label":0},{"Candidate ID":22,"Role":"Frontend Developer","Similarity Score":52.18,"Matched Skills":null,"AI Verdict":"Low Match","Label":0,"Predicted Label":0},{"Candidate ID":52,"Role":"HR Specialist","Similarity Score":52.17,"Matched Skills":"tensorflow","AI Verdict":"Partial Match","Label":0,"Predicted Label":0},{"Candidate ID":26,"Role":"HR Specialist","Similarity Score":51.97,"Matched Skills":"api","AI Verdict":"Partial Match","Label":0,"Predicted Label":0},{"Candidate ID":79,"Role":"Product Designer","Similarity Score":51.86,"Matched Skills":null,"AI Verdict":"Low Match","Label":0,"Predicted Label":0},{"Candidate ID":170,"Role":"Product Designer","Similarity Score":51.79,"Matched Skills":"sbert","AI Verdict":"Partial Match","Label":0,"Predicted Label":0},{"Candidate ID":113,"Role":"HR Specialist","Similarity Score":51.61,"Matched Skills":"bert","AI Verdict":"Partial Match","Label":0,"Predicted Label":0},{"Candidate ID":133,"Role":"Project Manager","Similarity Score":51.55,"Matched Skills":"python","AI Verdict":"Partial Match","Label":0,"Predicted Label":0},{"Candidate ID":180,"Role":"Frontend Developer","Similarity Score":51.54,"Matched Skills":null,"AI Verdict":"Low Match","Label":0,"Predicted Label":0},{"Candidate ID":128,"Role":"Frontend Developer","Similarity Score":51.04,"Matched Skills":null,"AI Verdict":"Low Match","Label":0,"Predicted Label":0},{"Candidate ID":53,"Role":"HR Specialist","Similarity Score":50.96,"Matched Skills":"sbert, nlp","AI Verdict":"Partial Match","Label":0,"Predicted Label":0},{"Candidate ID":34,"Role":"Frontend Developer","Similarity Score":50.86,"Matched Skills":null,"AI Verdict":"Low Match","Label":0,"Predicted Label":0},{"Candidate ID":177,"Role":"HR Specialist","Similarity Score":50.55,"Matched Skills":"api, nlp","AI Verdict":"Partial Match","Label":0,"Predicted Label":0},{"Candidate ID":93,"Role":"Product Designer","Similarity Score":50.53,"Matched Skills":null,"AI Verdict":"Low Match","Label":0,"Predicted Label":0},{"Candidate ID":195,"Role":"Marketing Manager","Similarity Score":50.43,"Matched Skills":"python, bert","AI Verdict":"Partial Match","Label":0,"Predicted Label":0},{"Candidate ID":30,"Role":"Frontend Developer","Similarity Score":50.4,"Matched Skills":null,"AI Verdict":"Low Match","Label":0,"Predicted Label":0},{"Candidate ID":168,"Role":"Frontend Developer","Similarity Score":50.32,"Matched Skills":null,"AI Verdict":"Low Match","Label":0,"Predicted Label":0},{"Candidate ID":10,"Role":"HR Specialist","Similarity Score":50.2,"Matched Skills":null,"AI Verdict":"Low Match","Label":0,"Predicted Label":0},{"Candidate ID":164,"Role":"HR Specialist","Similarity Score":49.99,"Matched Skills":"api","AI Verdict":"Partial Match","Label":0,"Predicted Label":0},{"Candidate ID":202,"Role":"Sales Executive","Similarity Score":49.93,"Matched Skills":"tensorflow","AI Verdict":"Partial Match","Label":0,"Predicted Label":0},{"Candidate ID":204,"Role":"HR Specialist","Similarity Score":49.72,"Matched Skills":"nlp","AI Verdict":"Partial Match","Label":0,"Predicted Label":0},{"Candidate ID":16,"Role":"Product Designer","Similarity Score":49.61,"Matched Skills":null,"AI Verdict":"Low Match","Label":0,"Predicted Label":0},{"Candidate ID":7,"Role":"Project Manager","Similarity Score":49.52,"Matched Skills":"api, nlp","AI Verdict":"Partial Match","Label":0,"Predicted Label":0},{"Candidate ID":121,"Role":"Product Designer","Similarity Score":49.16,"Matched Skills":null,"AI Verdict":"Low Match","Label":0,"Predicted Label":0},{"Candidate ID":122,"Role":"Product Designer","Similarity Score":49.03,"Matched Skills":null,"AI Verdict":"Low Match","Label":0,"Predicted Label":0},{"Candidate ID":155,"Role":"Frontend Developer","Similarity Score":48.92,"Matched Skills":null,"AI Verdict":"Low Match","Label":0,"Predicted Label":0},{"Candidate ID":160,"Role":"HR Specialist","Similarity Score":48.65,"Matched Skills":"nlp","AI Verdict":"Partial Match","Label":0,"Predicted Label":0},{"Candidate ID":51,"Role":"HR Specialist","Similarity Score":48.5,"Matched Skills":"bert","AI Verdict":"Partial Match","Label":0,"Predicted Label":0},{"Candidate ID":173,"Role":"HR Specialist","Similarity Score":48.46,"Matched Skills":"pytorch","AI Verdict":"Partial Match","Label":0,"Predicted Label":0},{"Candidate ID":42,"Role":"HR Specialist","Similarity Score":48.14,"Matched Skills":null,"AI Verdict":"Low Match","Label":0,"Predicted Label":0},{"Candidate ID":140,"Role":"Marketing Manager","Similarity Score":48.11,"Matched Skills":"bert","AI Verdict":"Partial Match","Label":0,"Predicted Label":0},{"Candidate ID":60,"Role":"Product Designer","Similarity Score":48.09,"Matched Skills":null,"AI Verdict":"Low Match","Label":0,"Predicted Label":0},{"Candidate ID":85,"Role":"Project Manager","Similarity Score":48.05,"Matched Skills":"pytorch","AI Verdict":"Partial Match","Label":0,"Predicted Label":0},{"Candidate ID":187,"Role":"Product Designer","Similarity Score":47.98,"Matched Skills":null,"AI Verdict":"Low Match","Label":0,"Predicted Label":0},{"Candidate ID":206,"Role":"Product Designer","Similarity Score":47.97,"Matched Skills":null,"AI Verdict":"Low Match","Label":0,"Predicted Label":0},{"Candidate ID":118,"Role":"Product Designer","Similarity Score":47.83,"Matched Skills":null,"AI Verdict":"Low Match","Label":0,"Predicted Label":0},{"Candidate ID":205,"Role":"HR Specialist","Similarity Score":47.82,"Matched Skills":"nlp","AI Verdict":"Partial Match","Label":0,"Predicted Label":0},{"Candidate ID":138,"Role":"Product Designer","Similarity Score":47.73,"Matched Skills":null,"AI Verdict":"Low Match","Label":0,"Predicted Label":0},{"Candidate ID":184,"Role":"Sales Executive","Similarity Score":47.71,"Matched Skills":"bert","AI Verdict":"Partial Match","Label":0,"Predicted Label":0},{"Candidate ID":72,"Role":"Product Designer","Similarity Score":47.58,"Matched Skills":null,"AI Verdict":"Low Match","Label":0,"Predicted Label":0},{"Candidate ID":87,"Role":"Product Designer","Similarity Score":47.37,"Matched Skills":null,"AI Verdict":"Low Match","Label":0,"Predicted Label":0},{"Candidate ID":198,"Role":"Product Designer","Similarity Score":46.96,"Matched Skills":null,"AI Verdict":"Low Match","Label":0,"Predicted Label":0},{"Candidate ID":105,"Role":"Project Manager","Similarity Score":46.66,"Matched Skills":"pytorch","AI Verdict":"Partial Match","Label":0,"Predicted Label":0},{"Candidate ID":61,"Role":"Sales Executive","Similarity Score":46.41,"Matched Skills":"api","AI Verdict":"Partial Match","Label":0,"Predicted Label":0},{"Candidate ID":137,"Role":"Sales Executive","Similarity Score":46.0,"Matched Skills":"pytorch","AI Verdict":"Partial Match","Label":0,"Predicted Label":0},{"Candidate ID":70,"Role":"Product Designer","Similarity Score":45.98,"Matched Skills":null,"AI Verdict":"Low Match","Label":0,"Predicted Label":0},{"Candidate ID":81,"Role":"Project Manager","Similarity Score":45.75,"Matched Skills":"pytorch","AI Verdict":"Partial Match","Label":0,"Predicted Label":0},{"Candidate ID":103,"Role":"HR Specialist","Similarity Score":45.72,"Matched Skills":null,"AI Verdict":"Low Match","Label":0,"Predicted Label":0},{"Candidate ID":166,"Role":"HR Specialist","Similarity Score":45.56,"Matched Skills":"nlp","AI Verdict":"Partial Match","Label":0,"Predicted Label":0},{"Candidate ID":147,"Role":"HR Specialist","Similarity Score":44.91,"Matched Skills":null,"AI Verdict":"Low Match","Label":0,"Predicted Label":0},{"Candidate ID":203,"Role":"Project Manager","Similarity Score":44.89,"Matched Skills":"sbert","AI Verdict":"Partial Match","Label":0,"Predicted Label":0},{"Candidate ID":142,"Role":"HR Specialist","Similarity Score":44.77,"Matched Skills":"api","AI Verdict":"Partial Match","Label":0,"Predicted Label":0},{"Candidate ID":125,"Role":"HR Specialist","Similarity Score":44.62,"Matched Skills":"api","AI Verdict":"Partial Match","Label":0,"Predicted Label":0},{"Candidate ID":9,"Role":"HR Specialist","Similarity Score":43.81,"Matched Skills":null,"AI Verdict":"Low Match","Label":0,"Predicted Label":0},{"Candidate ID":130,"Role":"Sales Executive","Similarity Score":43.64,"Matched Skills":"nlp","AI Verdict":"Partial Match","Label":0,"Predicted Label":0},{"Candidate ID":35,"Role":"HR Specialist","Similarity Score":43.61,"Matched Skills":null,"AI Verdict":"Low Match","Label":0,"Predicted Label":0},{"Candidate ID":64,"Role":"Sales Executive","Similarity Score":43.35,"Matched Skills":"python","AI Verdict":"Partial Match","Label":0,"Predicted Label":0},{"Candidate ID":74,"Role":"HR Specialist","Similarity Score":42.98,"Matched Skills":null,"AI Verdict":"Low Match","Label":0,"Predicted Label":0},{"Candidate ID":112,"Role":"Sales Executive","Similarity Score":42.85,"Matched Skills":null,"AI Verdict":"Low Match","Label":0,"Predicted Label":0},{"Candidate ID":116,"Role":"Sales Executive","Similarity Score":42.75,"Matched Skills":"nlp","AI Verdict":"Partial Match","Label":0,"Predicted Label":0},{"Candidate ID":163,"Role":"HR Specialist","Similarity Score":42.71,"Matched Skills":null,"AI Verdict":"Low Match","Label":0,"Predicted Label":0},{"Candidate ID":23,"Role":"Sales Executive","Similarity Score":42.66,"Matched Skills":"sbert","AI Verdict":"Partial Match","Label":0,"Predicted Label":0},{"Candidate ID":13,"Role":"Sales Executive","Similarity Score":42.55,"Matched Skills":"api","AI Verdict":"Partial Match","Label":0,"Predicted Label":0},{"Candidate ID":99,"Role":"HR Specialist","Similarity Score":42.52,"Matched Skills":null,"AI Verdict":"Low Match","Label":0,"Predicted Label":0},{"Candidate ID":80,"Role":"Project Manager","Similarity Score":42.13,"Matched Skills":null,"AI Verdict":"Low Match","Label":0,"Predicted Label":0},{"Candidate ID":149,"Role":"HR Specialist","Similarity Score":42.12,"Matched Skills":null,"AI Verdict":"Low Match","Label":0,"Predicted Label":0},{"Candidate ID":162,"Role":"HR Specialist","Similarity Score":41.81,"Matched Skills":null,"AI Verdict":"Low Match","Label":0,"Predicted Label":0},{"Candidate ID":156,"Role":"Project Manager","Similarity Score":41.64,"Matched Skills":null,"AI Verdict":"Low Match","Label":0,"Predicted Label":0},{"Candidate ID":141,"Role":"Project Manager","Similarity Score":41.06,"Matched Skills":null,"AI Verdict":"Low Match","Label":0,"Predicted Label":0},{"Candidate ID":68,"Role":"Project Manager","Similarity Score":40.98,"Matched Skills":null,"AI Verdict":"Low Match","Label":0,"Predicted Label":0},{"Candidate ID":88,"Role":"Project Manager","Similarity Score":40.94,"Matched Skills":null,"AI Verdict":"Low Match","Label":0,"Predicted Label":0},{"Candidate ID":110,"Role":"Project Manager","Similarity Score":40.89,"Matched Skills":null,"AI Verdict":"Low Match","Label":0,"Predicted Label":0},{"Candidate ID":58,"Role":"HR Specialist","Similarity Score":40.85,"Matched Skills":null,"AI Verdict":"Low Match","Label":0,"Predicted Label":0},{"Candidate ID":77,"Role":"Marketing Manager","Similarity Score":40.4,"Matched Skills":"pytorch","AI Verdict":"Partial Match","Label":0,"Predicted Label":0},{"Candidate ID":12,"Role":"Marketing Manager","Similarity Score":39.97,"Matched Skills":"python","AI Verdict":"Partial Match","Label":0,"Predicted Label":0},{"Candidate ID":109,"Role":"Project Manager","Similarity Score":39.69,"Matched Skills":null,"AI Verdict":"Low Match","Label":0,"Predicted Label":0},{"Candidate ID":48,"Role":"Project Manager","Similarity Score":39.65,"Matched Skills":null,"AI Verdict":"Low Match","Label":0,"Predicted Label":0},{"Candidate ID":97,"Role":"Sales Executive","Similarity Score":39.06,"Matched Skills":null,"AI Verdict":"Low Match","Label":0,"Predicted Label":0},{"Candidate ID":83,"Role":"Sales Executive","Similarity Score":38.93,"Matched Skills":null,"AI Verdict":"Low Match","Label":0,"Predicted Label":0},{"Candidate ID":38,"Role":"Sales Executive","Similarity Score":38.82,"Matched Skills":null,"AI Verdict":"Low Match","Label":0,"Predicted Label":0},{"Candidate ID":18,"Role":"Marketing Manager","Similarity Score":38.82,"Matched Skills":"pytorch","AI Verdict":"Partial Match","Label":0,"Predicted Label":0},{"Candidate ID":108,"Role":"Project Manager","Similarity Score":38.78,"Matched Skills":null,"AI Verdict":"Low Match","Label":0,"Predicted Label":0},{"Candidate ID":54,"Role":"Marketing Manager","Similarity Score":38.49,"Matched Skills":"sbert","AI Verdict":"Partial Match","Label":0,"Predicted Label":0},{"Candidate ID":134,"Role":"Sales Executive","Similarity Score":37.78,"Matched Skills":null,"AI Verdict":"Low Match","Label":0,"Predicted Label":0},{"Candidate ID":143,"Role":"Marketing Manager","Similarity Score":37.17,"Matched Skills":"sbert","AI Verdict":"Partial Match","Label":0,"Predicted Label":0},{"Candidate ID":161,"Role":"Sales Executive","Similarity Score":36.56,"Matched Skills":"nlp","AI Verdict":"Partial Match","Label":0,"Predicted Label":0},{"Candidate ID":39,"Role":"Sales Executive","Similarity Score":36.22,"Matched Skills":null,"AI Verdict":"Low Match","Label":0,"Predicted Label":0},{"Candidate ID":31,"Role":"Sales Executive","Similarity Score":35.88,"Matched Skills":null,"AI Verdict":"Low Match","Label":0,"Predicted Label":0},{"Candidate ID":100,"Role":"Marketing Manager","Similarity Score":35.68,"Matched Skills":null,"AI Verdict":"Low Match","Label":0,"Predicted Label":0},{"Candidate ID":94,"Role":"Marketing Manager","Similarity Score":34.66,"Matched Skills":null,"AI Verdict":"Low Match","Label":0,"Predicted Label":0},{"Candidate ID":65,"Role":"Marketing Manager","Similarity Score":34.32,"Matched Skills":null,"AI Verdict":"Low Match","Label":0,"Predicted Label":0},{"Candidate ID":176,"Role":"Marketing Manager","Similarity Score":34.09,"Matched Skills":null,"AI Verdict":"Low Match","Label":0,"Predicted Label":0},{"Candidate ID":76,"Role":"Marketing Manager","Similarity Score":33.88,"Matched Skills":null,"AI Verdict":"Low Match","Label":0,"Predicted Label":0},{"Candidate ID":191,"Role":"Marketing Manager","Similarity Score":33.87,"Matched Skills":null,"AI Verdict":"Low Match","Label":0,"Predicted Label":0},{"Candidate ID":114,"Role":"Marketing Manager","Similarity Score":33.81,"Matched Skills":null,"AI Verdict":"Low Match","Label":0,"Predicted Label":0},{"Candidate ID":62,"Role":"Marketing Manager","Similarity Score":33.75,"Matched Skills":null,"AI Verdict":"Low Match","Label":0,"Predicted Label":0},{"Candidate ID":36,"Role":"Marketing Manager","Similarity Score":33.57,"Matched Skills":null,"AI Verdict":"Low Match","Label":0,"Predicted Label":0},{"Candidate ID":4,"Role":"Marketing Manager","Similarity Score":33.46,"Matched Skills":null,"AI Verdict":"Low Match","Label":0,"Predicted Label":0},{"Candidate ID":201,"Role":"Marketing Manager","Similarity Score":32.96,"Matched Skills":null,"AI Verdict":"Low Match","Label":0,"Predicted Label":0},{"Candidate ID":208,"Role":"Marketing Manager","Similarity Score":32.88,"Matched Skills":null,"AI Verdict":"Low Match","Label":0,"Predicted Label":0},{"Candidate ID":131,"Role":"Sales Executive","Similarity Score":32.65,"Matched Skills":null,"AI Verdict":"Low Match","Label":0,"Predicted Label":0},{"Candidate ID":148,"Role":"Marketing Manager","Similarity Score":29.99,"Matched Skills":null,"AI Verdict":"Low Match","Label":0,"Predicted Label":0}];
+        const evalMetrics = {"train_size": 168, "test_size": 42, "accuracy": 0.9286, "precision": 0.8182, "recall": 0.9, "f1_score": 0.8571};
+        const tableBody = document.getElementById('tableBody');
+        const evalGrid = document.getElementById('evalGrid');
+
+        function renderMetrics() {
+            const metrics = [
+                { name: 'Accuracy', val: evalMetrics.accuracy },
+                { name: 'Precision', val: evalMetrics.precision },
+                { name: 'Recall', val: evalMetrics.recall },
+                { name: 'F1-Score', val: evalMetrics.f1_score }
+            ];
+
+            evalGrid.innerHTML = metrics.map(m => `
+                <div class="eval-card">
+                    <div class="metric-row">
+                        <span class="metric-name">${m.name}</span>
+                        <span class="metric-val">${(m.val * 100).toFixed(2)}%</span>
+                    </div>
+                    <div class="progress-bar-bg">
+                        <div class="progress-bar-fill" style="width: ${m.val * 100}%"></div>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        function renderTable(candidates) {
+            tableBody.innerHTML = '';
+            candidates.forEach((c, index) => {
+                const row = document.createElement('tr');
+                row.style.animationDelay = `${index * 0.02}s`;
+                
+                const scoreClass = c['Similarity Score'] > 75 ? 'score-high' : 
+                                  c['Similarity Score'] > 50 ? 'score-mid' : 'score-low';
+                
+                const skills = c['Matched Skills'] ? c['Matched Skills'].split(',').map(s => `<span class="skills-tag">${s.trim()}</span>`).join('') : '<span style="color: #64748b">None</span>';
+
+                row.innerHTML = `
+                    <td>#${c['Candidate ID']}</td>
+                    <td style="font-weight: 600; color: #e2e8f0">${c['Role']}</td>
+                    <td><span class="score-pill ${scoreClass}">${c['Similarity Score']}%</span></td>
+                    <td><span class="verdict-tag" style="color: ${c['AI Verdict'] === 'High Match' ? '#4ade80' : c['AI Verdict'] === 'Partial Match' ? '#facc15' : '#f87171'}">${c['AI Verdict']}</span></td>
+                    <td>${skills}</td>
+                `;
+                tableBody.appendChild(row);
+            });
+        }
+
+        function filterTable() {
+            const query = document.getElementById('searchInput').value.toLowerCase();
+            const filtered = data.filter(c => 
+                c['Role'].toLowerCase().includes(query) || 
+                c['Matched Skills'].toLowerCase().includes(query) ||
+                c['Candidate ID'].toString().includes(query)
+            );
+            renderTable(filtered);
+        }
+
+        document.addEventListener('DOMContentLoaded', () => {
+            renderTable(data);
+            renderMetrics();
+        });
+    </script>
+</body>
+</html>
+    
